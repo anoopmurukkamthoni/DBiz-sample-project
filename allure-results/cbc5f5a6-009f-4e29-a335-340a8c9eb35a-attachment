@@ -1,0 +1,637 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Goto homepage and add a product to cart
+- Location: C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:12:6
+
+# Error details
+
+```
+Error: locator.scrollIntoViewIfNeeded: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByRole('heading', { name: 'Delivery Options' })
+
+    at HomePage.AddTocart (C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\pages\homePage.js:62:33)
+    at C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:28:5
+```
+
+# Page snapshot
+
+```yaml
+- banner:
+  - link
+  - navigation:
+    - link "Men"
+    - link "Women"
+    - link "Kids"
+    - link "Home"
+    - link "Beauty"
+    - link "Genz"
+    - link "Studio"
+    - superscript: new
+  - text: Profile
+  - link "Wishlist"
+  - link "Bag"
+  - textbox "Search for products, brands and more"
+- main:
+  - list:
+    - listitem:
+      - link "Home"
+      - text: /
+    - listitem:
+      - link "Accessories"
+      - text: /
+    - listitem:
+      - link "Wallets"
+      - text: /
+    - listitem: Wallet
+  - heading "Wallet" [level=1]
+  - text: "- 19567 items FILTERS"
+  - list:
+    - listitem: Men
+    - listitem: Women
+    - listitem: Boys
+    - listitem: Girls
+  - text: Brand
+  - list:
+    - listitem: Sassora(632)
+    - listitem: WildHorn(591)
+    - listitem: Da Milano(591)
+    - listitem: CALFNERO(522)
+    - listitem: Hidesign(502)
+    - listitem: GUESS(428)
+    - listitem: CRAFT LINE(342)
+    - listitem: Provogue(314)
+  - text: + 449 more Price
+  - button
+  - button
+  - text: ₹100 - ₹10,100+ Color
+  - list:
+    - listitem: Black (5183)
+    - listitem: Brown (4162)
+    - listitem: Tan (1671)
+    - listitem: Blue (1615)
+    - listitem: Green (1136)
+    - listitem: Grey (673)
+    - listitem: Red (622)
+  - text: + 40 more Discount Range
+  - list:
+    - listitem: 10% and above
+    - listitem: 20% and above
+    - listitem: 30% and above
+    - listitem: 40% and above
+    - listitem: 50% and above
+    - listitem: 60% and above
+    - listitem: 70% and above
+    - listitem: 80% and above
+    - listitem: 90% and above
+  - text: "Sort by : Recommended"
+  - list:
+    - listitem:
+      - heading "Bundles" [level=4]
+    - listitem:
+      - heading "Country of Origin" [level=4]
+    - listitem:
+      - heading "Features" [level=4]
+    - listitem:
+      - heading "Length" [level=4]
+    - listitem:
+      - heading "Materials" [level=4]
+    - listitem:
+      - heading "Multipack Set" [level=4]
+    - listitem:
+      - heading "Net Quantity Unit" [level=4]
+    - listitem: + 11 more
+  - list:
+    - listitem:
+      - text: 4.7 | 169 AD
+      - link "IRTH by House of Titan Women Vera Abstract Textured Zip Around Wallet IRTH by House of Titan Women Vera Zip Around Wallet Rs. 1068Rs. 1425(25% OFF)":
+        - img "IRTH by House of Titan Women Vera Abstract Textured Zip Around Wallet"
+        - heading "IRTH by House of Titan" [level=3]
+        - heading "Women Vera Zip Around Wallet" [level=4]
+        - text: Rs. 1068Rs. 1425(25% OFF)
+    - listitem:
+      - text: 4.6 | 137 AD
+      - link "IRTH by House of Titan Women Yara Abstract Textured Two Fold Wallet IRTH by House of Titan Women Yara Two Fold Wallet Rs. 1391Rs. 1855(25% OFF)":
+        - img "IRTH by House of Titan Women Yara Abstract Textured Two Fold Wallet"
+        - heading "IRTH by House of Titan" [level=3]
+        - heading "Women Yara Two Fold Wallet" [level=4]
+        - text: Rs. 1391Rs. 1855(25% OFF)
+    - listitem:
+      - text: 4.6 | 1.4k
+      - link "Red Tape Men Textured Leather Two Fold Wallet Red Tape Leather Two Fold Wallet Rs. 539Rs. 2999(82% OFF)":
+        - img "Red Tape Men Textured Leather Two Fold Wallet"
+        - heading "Red Tape" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 539Rs. 2999(82% OFF)
+    - listitem:
+      - text: 4.5 | 3k
+      - link "Red Tape Solid Leather Two Fold Wallet Red Tape Leather Two Fold Wallet Rs. 531Rs. 2799(81% OFF)":
+        - img "Red Tape Solid Leather Two Fold Wallet"
+        - heading "Red Tape" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 531Rs. 2799(81% OFF)
+    - listitem:
+      - text: 4.7 | 328 AD
+      - link "ZOUK Women Ethnic Motifs Printed Nawabi Couture Kyra Flap Wallet ZOUK Nawabi Couture Kyra Wallet Rs. 799Rs. 2248(64% OFF)":
+        - img "ZOUK Women Ethnic Motifs Printed Nawabi Couture Kyra Flap Wallet"
+        - heading "ZOUK" [level=3]
+        - heading "Nawabi Couture Kyra Wallet" [level=4]
+        - text: Rs. 799Rs. 2248(64% OFF)
+    - listitem:
+      - text: 4.9 | 18
+      - link "MANGO Women Zip Around Wallet NEW MANGO Women Zip Around Wallet Rs. 1043Rs. 1490(30% OFF)":
+        - img "MANGO Women Zip Around Wallet"
+        - text: NEW
+        - heading "MANGO" [level=3]
+        - heading "Women Zip Around Wallet" [level=4]
+        - text: Rs. 1043Rs. 1490(30% OFF)
+    - listitem:
+      - text: 4.5 | 1.3k
+      - link "Allen Solly Men Leather Two Fold Wallet Allen Solly Leather Two Fold Wallet Rs. 779Rs. 1299(40% OFF)":
+        - img "Allen Solly Men Leather Two Fold Wallet"
+        - heading "Allen Solly" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 779Rs. 1299(40% OFF)
+    - listitem:
+      - text: 4.5 | 222 AD
+      - link "Mochi Men Leather Two Fold Wallet Mochi Leather Two Fold Wallet Rs. 763Rs. 1090(30% OFF)":
+        - img "Mochi Men Leather Two Fold Wallet"
+        - heading "Mochi" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 763Rs. 1090(30% OFF)
+    - listitem:
+      - text: 4.6 | 1.3k
+      - link "Fastrack Women Two Fold Wallet Fastrack Women Two Fold Wallet Rs. 593Rs. 849(Rs. 256 OFF)":
+        - img "Fastrack Women Two Fold Wallet"
+        - heading "Fastrack" [level=3]
+        - heading "Women Two Fold Wallet" [level=4]
+        - text: Rs. 593Rs. 849(Rs. 256 OFF)
+    - listitem:
+      - text: 4.6 | 617
+      - link "Fastrack Women Textured Two Fold Wallet Fastrack Textured Two Fold Wallet Rs. 867Rs. 1399(38% OFF)":
+        - img "Fastrack Women Textured Two Fold Wallet"
+        - heading "Fastrack" [level=3]
+        - heading "Textured Two Fold Wallet" [level=4]
+        - text: Rs. 867Rs. 1399(38% OFF)
+    - listitem:
+      - text: 4.7 | 97 AD
+      - link "Van Heusen Men Textured Leather Two Fold Wallet Van Heusen Leather Two Fold Wallet Rs. 649Rs. 1299(50% OFF)":
+        - img "Van Heusen Men Textured Leather Two Fold Wallet"
+        - heading "Van Heusen" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 649Rs. 1299(50% OFF)
+    - listitem:
+      - text: 4.5 | 1.7k
+      - link "Tommy Hilfiger Men Leather Two Fold Wallet Rs. 1524Rs. 2499(39% OFF)":
+        - heading "Tommy Hilfiger" [level=3]
+        - heading "Men Leather Two Fold Wallet" [level=4]
+        - text: Rs. 1524Rs. 2499(39% OFF)
+    - listitem:
+      - text: 4.6 | 796
+      - link "Allen Solly Men Leather Three Fold Wallet Rs. 899Rs. 1499(40% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Men Leather Three Fold Wallet" [level=4]
+        - text: Rs. 899Rs. 1499(40% OFF)
+    - listitem:
+      - text: 4.8 | 35 AD
+      - link "IRTH by House of Titan Women Textured Card Holder Rs. 997Rs. 1425(30% OFF)":
+        - heading "IRTH by House of Titan" [level=3]
+        - heading "Women Textured Card Holder" [level=4]
+        - text: Rs. 997Rs. 1425(30% OFF)
+    - listitem:
+      - text: 4.6 | 158
+      - link "Allen Solly Two Fold Wallet Rs. 869Rs. 1499(42% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Two Fold Wallet" [level=4]
+        - text: Rs. 869Rs. 1499(42% OFF)
+    - listitem:
+      - link "RARE RABBIT Leather Two Fold Wallet Rs. 1499 Only Few Left!":
+        - heading "RARE RABBIT" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 1499 Only Few Left!
+    - listitem:
+      - text: 4.5 | 124 AD
+      - link "IRTH by House of Titan Women Dara Two Fold Wallet Rs. 1391Rs. 1855(25% OFF)":
+        - heading "IRTH by House of Titan" [level=3]
+        - heading "Women Dara Two Fold Wallet" [level=4]
+        - text: Rs. 1391Rs. 1855(25% OFF)
+    - listitem:
+      - text: 4.3 | 160
+      - link "Fastrack Women Two Fold Wallet Rs. 681Rs. 1099(38% OFF)":
+        - heading "Fastrack" [level=3]
+        - heading "Women Two Fold Wallet" [level=4]
+        - text: Rs. 681Rs. 1099(38% OFF)
+    - listitem:
+      - text: 4.7 | 50
+      - link "Puma Classic L. V2 Leather Wallet Rs. 1149Rs. 2299(50% OFF)":
+        - heading "Puma" [level=3]
+        - heading "Classic L. V2 Leather Wallet" [level=4]
+        - text: Rs. 1149Rs. 2299(50% OFF)
+    - listitem:
+      - text: 4.5 | 27 AD
+      - link "Mochi Leather Two Fold Wallet Rs. 1490":
+        - heading "Mochi" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 1490
+    - listitem:
+      - text: 4.6 | 191
+      - link "Allen Solly Men Leather Two Fold Wallet Rs. 599Rs. 999(40% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Men Leather Two Fold Wallet" [level=4]
+        - text: Rs. 599Rs. 999(40% OFF)
+    - listitem:
+      - text: 4.5 | 82
+      - link "Allen Solly Women Zip Around Wallet Rs. 869Rs. 1499(42% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Women Zip Around Wallet" [level=4]
+        - text: Rs. 869Rs. 1499(42% OFF)
+    - listitem:
+      - text: 4.6 | 79 AD
+      - link "IRTH by House of Titan Women Kira Zip Around Wallet Rs. 997Rs. 1425(30% OFF)":
+        - heading "IRTH by House of Titan" [level=3]
+        - heading "Women Kira Zip Around Wallet" [level=4]
+        - text: Rs. 997Rs. 1425(30% OFF)
+    - listitem:
+      - text: 4.5 | 845
+      - link "Allen Solly Men Leather Three Fold Wallet Rs. 749Rs. 1499(50% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Men Leather Three Fold Wallet" [level=4]
+        - text: Rs. 749Rs. 1499(50% OFF)
+    - listitem:
+      - text: 4.5 | 1.4k
+      - link "Fastrack Women Solid Two Fold Wallet Rs. 623Rs. 1199(48% OFF)":
+        - heading "Fastrack" [level=3]
+        - heading "Women Solid Two Fold Wallet" [level=4]
+        - text: Rs. 623Rs. 1199(48% OFF)
+    - listitem:
+      - text: 4.6 | 97 AD
+      - link "Van Heusen Men Leather Two Fold Wallet Rs. 749Rs. 1499(50% OFF)":
+        - heading "Van Heusen" [level=3]
+        - heading "Men Leather Two Fold Wallet" [level=4]
+        - text: Rs. 749Rs. 1499(50% OFF)
+    - listitem:
+      - text: 4.6 | 112
+      - link "Van Heusen Leather Two Fold Wallet Rs. 649Rs. 1299(50% OFF)":
+        - heading "Van Heusen" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 649Rs. 1299(50% OFF)
+    - listitem:
+      - text: 4.3 | 49
+      - link "The Wallet Store Leather Three Fold Wallet Rs. 947Rs. 2199(57% OFF)":
+        - heading "The Wallet Store" [level=3]
+        - heading "Leather Three Fold Wallet" [level=4]
+        - text: Rs. 947Rs. 2199(57% OFF)
+    - listitem:
+      - text: 4.6 | 151 AD
+      - link "MIRAGGIO Bi-Fold Wallet Rs. 1399Rs. 1999(30% OFF)":
+        - heading "MIRAGGIO" [level=3]
+        - heading "Bi-Fold Wallet" [level=4]
+        - text: Rs. 1399Rs. 1999(30% OFF)
+    - listitem:
+      - text: 4.7 | 261
+      - link "Puma Printed Two Fold Wallet Rs. 899Rs. 1799(50% OFF)":
+        - heading "Puma" [level=3]
+        - heading "Printed Two Fold Wallet" [level=4]
+        - text: Rs. 899Rs. 1799(50% OFF)
+    - listitem:
+      - link "NEW URBAN ALFAMI PU Zip Around Wallet Rs. 329Rs. 1499(78% OFF)":
+        - text: NEW
+        - heading "URBAN ALFAMI" [level=3]
+        - heading "PU Zip Around Wallet" [level=4]
+        - text: Rs. 329Rs. 1499(78% OFF)
+    - listitem:
+      - text: 4.8 | 40 AD
+      - link "ZOUK Wallet Nawabi Couture Rs. 999Rs. 2434(59% OFF)":
+        - heading "ZOUK" [level=3]
+        - heading "Wallet Nawabi Couture" [level=4]
+        - text: Rs. 999Rs. 2434(59% OFF)
+    - listitem:
+      - text: 4.7 | 73
+      - link "Van Heusen Leather Two Fold Wallet Rs. 649Rs. 1299(50% OFF)":
+        - heading "Van Heusen" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 649Rs. 1299(50% OFF)
+    - listitem:
+      - text: 4.6 | 757
+      - link "Allen Solly Men Leather Two Fold Wallet Rs. 649Rs. 1299(50% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Men Leather Two Fold Wallet" [level=4]
+        - text: Rs. 649Rs. 1299(50% OFF)
+    - listitem:
+      - text: 4.6 | 76 AD
+      - link "Van Heusen Men Leather Two Fold Wallet Rs. 899Rs. 1499(40% OFF)":
+        - heading "Van Heusen" [level=3]
+        - heading "Men Leather Two Fold Wallet" [level=4]
+        - text: Rs. 899Rs. 1499(40% OFF)
+    - listitem:
+      - text: 4.5 | 280
+      - link "Fastrack Women Two Fold Wallet Rs. 593Rs. 849(Rs. 256 OFF)":
+        - heading "Fastrack" [level=3]
+        - heading "Women Two Fold Wallet" [level=4]
+        - text: Rs. 593Rs. 849(Rs. 256 OFF)
+    - listitem:
+      - link "Puma Unisex Metal Logo Wallet Rs. 749Rs. 1499(50% OFF)":
+        - heading "Puma" [level=3]
+        - heading "Unisex Metal Logo Wallet" [level=4]
+        - text: Rs. 749Rs. 1499(50% OFF)
+    - listitem:
+      - text: 4.3 | 58 AD
+      - link "Mochi Men Leather Two Fold Wallet Rs. 903Rs. 1290(30% OFF)":
+        - heading "Mochi" [level=3]
+        - heading "Men Leather Two Fold Wallet" [level=4]
+        - text: Rs. 903Rs. 1290(30% OFF)
+    - listitem:
+      - text: 4.6 | 559
+      - link "LONDON ALLEY Leather Two Fold Wallet Rs. 1228Rs. 1999(39% OFF)":
+        - heading "LONDON ALLEY" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 1228Rs. 1999(39% OFF)
+    - listitem:
+      - text: 4.5 | 640
+      - link "Fastrack Women Two Fold Wallet Rs. 671Rs. 1199(44% OFF)":
+        - heading "Fastrack" [level=3]
+        - heading "Women Two Fold Wallet" [level=4]
+        - text: Rs. 671Rs. 1199(44% OFF)
+    - listitem:
+      - text: 4.5 | 55 AD
+      - link "Mochi Leather Two Fold Wallet Rs. 1490":
+        - heading "Mochi" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 1490
+    - listitem:
+      - text: 4.7 | 40
+      - link "Van Heusen Women Three Fold Wallet Rs. 1139Rs. 1899(40% OFF)":
+        - heading "Van Heusen" [level=3]
+        - heading "Women Three Fold Wallet" [level=4]
+        - text: Rs. 1139Rs. 1899(40% OFF)
+    - listitem:
+      - text: 4.4 | 1.3k
+      - link "Lavie Chic Bifold Wallet Rs. 499Rs. 1599(Rs. 1100 OFF)":
+        - heading "Lavie" [level=3]
+        - heading "Chic Bifold Wallet" [level=4]
+        - text: Rs. 499Rs. 1599(Rs. 1100 OFF)
+    - listitem:
+      - text: 4.6 | 75 AD
+      - link "ZOUK Floral Zip Around Wallet Rs. 524Rs. 2198(76% OFF)":
+        - heading "ZOUK" [level=3]
+        - heading "Floral Zip Around Wallet" [level=4]
+        - text: Rs. 524Rs. 2198(76% OFF)
+    - listitem:
+      - text: 4.6 | 1.9k
+      - link "Louis Philippe Solid Two Fold Leather Wallet Rs. 1259Rs. 1799(30% OFF)":
+        - heading "Louis Philippe" [level=3]
+        - heading "Solid Two Fold Leather Wallet" [level=4]
+        - text: Rs. 1259Rs. 1799(30% OFF)
+    - listitem:
+      - link "NEW URBAN ALFAMI PU Fashion Rs. 299Rs. 999(70% OFF)":
+        - text: NEW
+        - heading "URBAN ALFAMI" [level=3]
+        - heading "PU Fashion" [level=4]
+        - text: Rs. 299Rs. 999(70% OFF)
+    - listitem:
+      - text: 4.5 | 28 AD
+      - link "Mochi Textured Two Fold Wallet Rs. 834Rs. 1490(44% OFF)":
+        - heading "Mochi" [level=3]
+        - heading "Textured Two Fold Wallet" [level=4]
+        - text: Rs. 834Rs. 1490(44% OFF)
+    - listitem:
+      - text: 4.7 | 25
+      - link "MANGO Women Zip Around Wallet Rs. 1194Rs. 1990(40% OFF) Only Few Left!":
+        - heading "MANGO" [level=3]
+        - heading "Women Zip Around Wallet" [level=4]
+        - text: Rs. 1194Rs. 1990(40% OFF) Only Few Left!
+    - listitem:
+      - text: 4.6 | 253
+      - link "Allen Solly Leather Two Fold Wallet Rs. 779Rs. 1299(40% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Leather Two Fold Wallet" [level=4]
+        - text: Rs. 779Rs. 1299(40% OFF)
+    - listitem:
+      - text: 4.7 | 1.9k AD
+      - link "Allen Solly Men Solid Two Fold Wallet Rs. 649Rs. 1299(50% OFF)":
+        - heading "Allen Solly" [level=3]
+        - heading "Men Solid Two Fold Wallet" [level=4]
+        - text: Rs. 649Rs. 1299(50% OFF)
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+  - list:
+    - listitem: Page 1
+    - listitem: Previous
+    - listitem: Page 1 of 392
+    - listitem: Next
+  - text: Similar Products ✕
+- paragraph: UPTO ₹200 OFF
+- contentinfo:
+  - paragraph:
+    - link "ONLINE SHOPPING"
+  - link "Men"
+  - link "Women"
+  - link "Kids"
+  - link "Home"
+  - link "Beauty"
+  - link "Genz"
+  - link "Gift Cards"
+  - link "Myntra Insider"
+  - paragraph: USEFUL LINKS
+  - link "Blog"
+  - link "Careers"
+  - link "Site Map"
+  - link "Corporate Information"
+  - link "Whitehat"
+  - link "Cleartrip"
+  - link "Myntra Global"
+  - paragraph: CUSTOMER POLICIES
+  - link "Contact Us"
+  - link "FAQ"
+  - link "T&C"
+  - link "Terms Of Use"
+  - link "Track Orders"
+  - link "Shipping"
+  - link "Cancellation"
+  - link "Privacy policy"
+  - link "Grievance Redressal"
+  - link "FSSAI Food Safety Connect app"
+  - paragraph: EXPERIENCE MYNTRA APP ON MOBILE
+  - link
+  - link
+  - text: KEEP IN TOUCH
+  - link
+  - link
+  - link
+  - link
+  - strong: 100% ORIGINAL
+  - text: guarantee for all products at myntra.com
+  - strong: Return within 14days
+  - text: of receiving your order
+  - separator
+  - text: POPULAR SEARCHES
+  - link "Adidas |"
+  - link "Arrow |"
+  - link "Fila |"
+  - link "Online Shopping |"
+  - link "Nike |"
+  - link "Pepe Jeans |"
+  - link "Puma |"
+  - link "United Colors Of Benetton |"
+  - link "Fastrack |"
+  - link "Shorts |"
+  - link "Being Human |"
+  - link "Skirts |"
+  - link "Woodland |"
+  - link "Supra |"
+  - link "Dresses |"
+  - link "Clothing |"
+  - link "Jewellery |"
+  - link "T Shirts |"
+  - link "Shoes |"
+  - link "Bags |"
+  - link "Watches |"
+  - link "Caps |"
+  - link "Shirts |"
+  - link "Backpacks |"
+  - link "Flip Flops |"
+  - link "Sunglasses |"
+  - link "Kurtas |"
+  - link "Lingerie |"
+  - link "Jackets |"
+  - link "Skechers |"
+  - link "Saree |"
+  - link "Sandals |"
+  - link "Puma Tshirts |"
+  - link "Woodland Shoes |"
+  - link "Titan Watches |"
+  - link "Fastrack Watches |"
+  - link "Wrangler Shirts |"
+  - link "Adidas Tshirts |"
+  - link "Nike Shoes |"
+  - link "Roadster Shirts |"
+  - link "Casual Shoes |"
+  - link "Running Shoes |"
+  - link "Nike Sports Shoes |"
+  - link "Jeans |"
+  - link "Being Human Tshirts |"
+  - link "Converse Shoes |"
+  - link "Cricket Shoes"
+  - text: In case of any concern,
+  - link "Contact Us"
+  - text: © 2026 www.myntra.com. All rights reserved.
+  - link "A Flipkart company"
+- img
+```
+
+# Test source
+
+```ts
+   1 | const { expect } = require("@playwright/test");
+   2 |
+   3 | // HomePage class using Playwright's Page Object Model (POM) pattern
+   4 | exports.HomePage = class HomePage {
+   5 |     constructor(page) {
+   6 |       this.page = page;
+   7 |   
+   8 |       // Define locators for Flipkart.
+   9 |       this.clickLoginCloseButton = page.getByRole('button', { name: '✕' });
+   10 |       this.clickSearchBar = page.getByRole('textbox', { name: 'Search for Products, Brands' });
+   11 |       this.clickFirstsuggestion = page.getByRole('link', { name: 'mobiles 5g in Mobiles' });
+   12 |       this.clickFirstProduct = page.getByRole('link', { name: 'Bestseller MOTOROLA g57 power' })
+   13 |       this.clickAddToCartIcon = page.getByRole('button', { name: /add to cart/i });
+   14 |       this.cartIcon = page.getByRole('link', { name: 'Cart 1 Cart' });
+   15 |       this.verifyProductInCart = this.page.getByText('MOTOROLA g57 power 5G');
+   16 |
+   17 |       //Define locators for Myntra
+   18 |       this.SearchBar = page.getByRole('textbox', { name: 'Search for products, brands' });
+   19 |       this.SelectSuggestion = page.getByText('Shirts For Men');
+   20 |       this.selectProduct = page.getByRole('link', { name: 'Red Tape Men Textured Leather' });
+   21 |       this.deliveryOption = page.getByRole('heading', { name: 'Delivery Options' });
+   22 |       this.addToCartButton = page.getByText('ADD TO BAG');
+   23 |       this.cartIconMyntra = page.getByRole('link', { name: '1 Bag' }).locator('span').first();
+   24 |       this.verifyProductInCartMyntra = page.getByRole('link', { name: 'Men Premium Slim Fit Striped' });
+   25 |       
+   26 |       
+   27 |     }
+   28 |
+   29 |     async selectFirstAvailableSize() {
+   30 |   const sizes = this.page.locator(
+   31 |     '.product-sizeButtonsContainer button:not([disabled])'
+   32 |   );
+   33 |
+   34 |   await sizes.first().scrollIntoViewIfNeeded();
+   35 |   await sizes.first().click();
+   36 | }
+   37 |
+   38 |   
+   39 |     /*
+   40 |      * Navigate to the given URL and handle the "Yes" confirmation button
+   41 |      * @param {string} url - The URL to navigate to
+   42 |      */
+   43 |     async gotoUrl(url) {
+   44 |       await this.page.goto(url);
+   45 |     }
+   46 |
+   47 |     async AddTocart (productName) {
+   48 |       await this.SearchBar.waitFor({ state: 'visible' });
+   49 |       await this.SearchBar.fill(productName);
+   50 |       await this.page.keyboard.press('Enter');
+   51 |       await this.page.waitForTimeout(5000);
+   52 |       //await this.SelectSuggestion.waitFor({ state: 'visible' });
+   53 |       //await this.SelectSuggestion.click();
+   54 |       //await this.page.waitForTimeout(5000);
+   55 |       await this.selectProduct.waitFor({ state: 'visible' });
+   56 |       await this.selectProduct.click();
+   57 |       console.log('Product is searched and product details page is displayed');
+   58 |       /*await this.page.locator('.product-sizeButtonsContainer').waitFor();
+   59 |       await this.selectFirstAvailableSize();
+   60 |       await this.page.waitForTimeout(5000);*/
+   61 |       //await this.addToCartButton.waitFor({ state: 'visible' });
+>  62 |       await this.deliveryOption.scrollIntoViewIfNeeded();
+      |                                 ^ Error: locator.scrollIntoViewIfNeeded: Test timeout of 30000ms exceeded.
+   63 |       console.log('Delivery options are displayed');
+   64 |       await this.addToCartButton.waitFor({ state: 'visible', timeout: 10000 });
+   65 |       await this.addToCartButton.scrollIntoViewIfNeeded();
+   66 |       await this.addToCartButton.click();
+   67 |       console.log('Product is added to cart');
+   68 |     }
+   69 |
+   70 |     /*async AddProduct(productName) { 
+   71 |
+   72 |       await this.clickSearchBar.waitFor({ state: 'visible' });
+   73 |       await this.clickSearchBar.fill(productName);
+   74 |       await this.page.waitForTimeout(5000);
+   75 |       await this.clickFirstsuggestion.waitFor({ state: 'visible' });
+   76 |       await this.clickFirstsuggestion.click();
+   77 |       await this.page.waitForTimeout(5000);
+   78 |       await this.clickFirstProduct.waitFor({ state: 'visible' });
+   79 |       await this.clickFirstProduct.click();
+   80 |       console.log('Product is searched and product details page is displayed');
+   81 |
+   82 |     }
+   83 |
+   84 |     async AddProductToCart() {
+   85 |
+   86 |
+   87 |       await this.clickAddToCartIcon.waitFor({ state: 'visible' });
+   88 |       await this.clickAddToCartIcon.click();
+   89 |       console.log('Product is added to cart');
+   90 |       await this.cartIcon.waitFor({ state: 'visible' });
+   91 |       await this.cartIcon.click();
+   92 |       console.log('Cart page is displayed');
+   93 |       await this.VerifyProductInCart.waitFor({ state: 'visible' });
+   94 |       console.log('Product is verified in cart');
+   95 |     }}*/
+   96 |   
+   97 |     /**
+   98 |      * Wait for and click the "Login to your account" button
+   99 |      */
+  100 |
+  101 |   }
+  102 |    
+```

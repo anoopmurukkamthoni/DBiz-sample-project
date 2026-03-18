@@ -1,0 +1,4 @@
+Home page has been opened
+Product is searched and product details page is displayed
+Cart page is displayed empty
+product added to cart

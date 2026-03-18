@@ -1,0 +1,115 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Goto homepage and add a product to cart
+- Location: C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:12:6
+
+# Error details
+
+```
+Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByText('Shirts For Men') to be visible
+
+    at HomePage.AddTocart (C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\pages\homePage.js:42:35)
+    at C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:28:5
+```
+
+# Test source
+
+```ts
+   1 | const { expect } = require("@playwright/test");
+   2 |
+   3 | // HomePage class using Playwright's Page Object Model (POM) pattern
+   4 | exports.HomePage = class HomePage {
+   5 |     constructor(page) {
+   6 |       this.page = page;
+   7 |   
+   8 |       // Define locators for Flipkart.
+   9 |       this.clickLoginCloseButton = page.getByRole('button', { name: '✕' });
+  10 |       this.clickSearchBar = page.getByRole('textbox', { name: 'Search for Products, Brands' });
+  11 |       this.clickFirstsuggestion = page.getByRole('link', { name: 'mobiles 5g in Mobiles' });
+  12 |       this.clickFirstProduct = page.getByRole('link', { name: 'Bestseller MOTOROLA g57 power' })
+  13 |       this.clickAddToCartIcon = page.getByRole('button', { name: /add to cart/i });
+  14 |       this.cartIcon = page.getByRole('link', { name: 'Cart 1 Cart' });
+  15 |       this.verifyProductInCart = this.page.getByText('MOTOROLA g57 power 5G');
+  16 |
+  17 |       //Define locators for Myntra
+  18 |       this.SearchBar = page.getByRole('textbox', { name: 'Search for products, brands' });
+  19 |       this.SelectSuggestion = page.getByText('Shirts For Men');
+  20 |       this.selectProduct = page.getByRole('link', { name: 'Powerlook Men Tartan Checks' });
+  21 |       this.selectSize = page.getByRole('button', { name: '42' });
+  22 |       this.addToCartButton = page.getByText('ADD TO BAG'); 
+  23 |       
+  24 |       
+  25 |     }
+  26 |
+  27 |   
+  28 |     /*
+  29 |      * Navigate to the given URL and handle the "Yes" confirmation button
+  30 |      * @param {string} url - The URL to navigate to
+  31 |      */
+  32 |     async gotoUrl(url) {
+  33 |       await this.page.goto(url);
+  34 |       //await this.clickLoginCloseButton.waitFor({ state: 'visible' });
+  35 |       //await this.clickLoginCloseButton.click({ timeout: 60000 });
+  36 |     }
+  37 |
+  38 |     async AddTocart (productName) {
+  39 |       await this.SearchBar.waitFor({ state: 'visible' });
+  40 |       await this.SearchBar.fill(productName);
+  41 |       await this.page.waitForTimeout(5000);
+> 42 |       await this.SelectSuggestion.waitFor({ state: 'visible' });
+     |                                   ^ Error: locator.waitFor: Target page, context or browser has been closed
+  43 |       await this.SelectSuggestion.click();
+  44 |       await this.page.waitForTimeout(5000);
+  45 |       await this.selectProduct.waitFor({ state: 'visible' });
+  46 |       await this.selectProduct.click();
+  47 |       console.log('Product is searched and product details page is displayed');
+  48 |       await this.selectSize.waitFor({ state: 'visible' });
+  49 |       await this.selectSize.click();
+  50 |       await this.page.waitForTimeout(5000);
+  51 |       await this.addToCartButton.waitFor({ state: 'visible' });
+  52 |       await this.addToCartButton.click();
+  53 |       console.log('Product is added to cart');
+  54 |     }
+  55 |
+  56 |     /*async AddProduct(productName) { 
+  57 |
+  58 |       await this.clickSearchBar.waitFor({ state: 'visible' });
+  59 |       await this.clickSearchBar.fill(productName);
+  60 |       await this.page.waitForTimeout(5000);
+  61 |       await this.clickFirstsuggestion.waitFor({ state: 'visible' });
+  62 |       await this.clickFirstsuggestion.click();
+  63 |       await this.page.waitForTimeout(5000);
+  64 |       await this.clickFirstProduct.waitFor({ state: 'visible' });
+  65 |       await this.clickFirstProduct.click();
+  66 |       console.log('Product is searched and product details page is displayed');
+  67 |
+  68 |     }
+  69 |
+  70 |     async AddProductToCart() {
+  71 |
+  72 |
+  73 |       await this.clickAddToCartIcon.waitFor({ state: 'visible' });
+  74 |       await this.clickAddToCartIcon.click();
+  75 |       console.log('Product is added to cart');
+  76 |       await this.cartIcon.waitFor({ state: 'visible' });
+  77 |       await this.cartIcon.click();
+  78 |       console.log('Cart page is displayed');
+  79 |       await this.VerifyProductInCart.waitFor({ state: 'visible' });
+  80 |       console.log('Product is verified in cart');
+  81 |     }}*/
+  82 |   
+  83 |     /**
+  84 |      * Wait for and click the "Login to your account" button
+  85 |      */
+  86 |
+  87 |   }
+  88 |    
+```

@@ -1,0 +1,798 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Goto homepage and add a product to cart
+- Location: C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:12:6
+
+# Error details
+
+```
+Error: locator.waitFor: Error: strict mode violation: getByRole('link', { name: 'Powerlook Men Tartan Checks' }) resolved to 2 elements:
+    1) <a target="_blank" data-refreshpage="true" href="shirts/powerlook/powerlook-men-tartan-checks-opaque-casual-shirt/32741136/buy">…</a> aka getByRole('link', { name: 'Powerlook Men Tartan Checks Opaque Casual Shirt Powerlook Opaque Casual Shirt' })
+    2) <a target="_blank" data-refreshpage="true" href="shirts/powerlook/powerlook-men-tartan-checks-checked-casual-shirt/39847967/buy">…</a> aka getByRole('link', { name: 'Powerlook Men Tartan Checks Checked Casual Shirt NEW Powerlook Casual Shirt Rs' })
+
+Call log:
+  - waiting for getByRole('link', { name: 'Powerlook Men Tartan Checks' }) to be visible
+
+    at HomePage.AddTocart (C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\pages\homePage.js:46:32)
+    at C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:28:5
+```
+
+# Page snapshot
+
+```yaml
+- banner:
+  - link
+  - navigation:
+    - link "Men"
+    - link "Women"
+    - link "Kids"
+    - link "Home"
+    - link "Beauty"
+    - link "Genz"
+    - link "Studio"
+    - superscript: new
+  - text: Profile
+  - link "Wishlist"
+  - link "Bag"
+  - textbox "Search for products, brands and more"
+- main:
+  - list:
+    - listitem:
+      - link "Home"
+      - text: /
+    - listitem:
+      - link "Clothing"
+      - text: /
+    - listitem: Shirts
+  - heading "Shirts" [level=1]
+  - text: "- 298160 items FILTERS"
+  - list:
+    - listitem: Men
+    - listitem: Women
+    - listitem: Boys
+    - listitem: Girls
+  - text: Brand
+  - list:
+    - listitem: HIGHLANDER(8735)
+    - listitem: Roadster(6729)
+    - listitem: Crimsoune Club(5587)
+    - listitem: Van Heusen(4962)
+    - listitem: Arrow(4731)
+    - listitem: Allen Solly(4498)
+    - listitem: Campus Sutra(4491)
+    - listitem: Snitch(4442)
+  - text: + 2502 more Price
+  - button
+  - button
+  - text: ₹100 - ₹10,100+ Color
+  - list:
+    - listitem: Blue (46133)
+    - listitem: White (42685)
+    - listitem: Black (27918)
+    - listitem: Green (25728)
+    - listitem: Grey (18155)
+    - listitem: Navy Blue (17994)
+    - listitem: Beige (14543)
+  - text: + 44 more Discount Range
+  - list:
+    - listitem: 10% and above
+    - listitem: 20% and above
+    - listitem: 30% and above
+    - listitem: 40% and above
+    - listitem: 50% and above
+    - listitem: 60% and above
+    - listitem: 70% and above
+    - listitem: 80% and above
+    - listitem: 90% and above
+  - text: "Sort by : Recommended"
+  - list:
+    - listitem:
+      - heading "Add-Ons" [level=4]
+    - listitem:
+      - heading "Bundles" [level=4]
+    - listitem:
+      - heading "Collar" [level=4]
+    - listitem:
+      - heading "Country of Origin" [level=4]
+    - listitem:
+      - heading "Fabrics" [level=4]
+    - listitem:
+      - heading "Fashion Trends" [level=4]
+    - listitem:
+      - heading "Features" [level=4]
+    - listitem: + 20 more
+  - list:
+    - listitem:
+      - text: 4 | 449 AD
+      - link "Powerlook Men Tartan Checks Opaque Casual Shirt Powerlook Opaque Casual Shirt Rs. 2510Rs. 2699(7% OFF)":
+        - img "Powerlook Men Tartan Checks Opaque Casual Shirt"
+        - heading "Powerlook" [level=3]
+        - heading "Opaque Casual Shirt" [level=4]
+        - text: Rs. 2510Rs. 2699(7% OFF)
+    - listitem:
+      - text: 4.4 | 323 AD
+      - link "Nautica Men Premium Slim Fit Striped Cotton Linen Casual Shirt Nautica Slim Fit Casual Shirt Rs. 1175Rs. 2399(51% OFF)":
+        - img "Nautica Men Premium Slim Fit Striped Cotton Linen Casual Shirt"
+        - heading "Nautica" [level=3]
+        - heading "Slim Fit Casual Shirt" [level=4]
+        - text: Rs. 1175Rs. 2399(51% OFF)
+    - listitem:
+      - link "DL Woman Vertical Striped Shirt Collar Cotton Wrap Top NEW DL Woman Striped Knotted Shirt Rs. 1449Rs. 3999(64% OFF)":
+        - img "DL Woman Vertical Striped Shirt Collar Cotton Wrap Top"
+        - text: NEW
+        - heading "DL Woman" [level=3]
+        - heading "Striped Knotted Shirt" [level=4]
+        - text: Rs. 1449Rs. 3999(64% OFF)
+    - listitem:
+      - text: 4.1 | 799
+      - link "HERE&NOW Women Oversized Fit Solid Spread Collar Cotton Casual Shirt HERE&NOW Women Oversized Cotton Shirt Rs. 748Rs. 2299(67% OFF) Only Few Left!":
+        - img "HERE&NOW Women Oversized Fit Solid Spread Collar Cotton Casual Shirt"
+        - heading "HERE&NOW" [level=3]
+        - heading "Women Oversized Cotton Shirt" [level=4]
+        - text: Rs. 748Rs. 2299(67% OFF) Only Few Left!
+    - listitem:
+      - text: 4.8 | 17 AD
+      - link "Powerlook Men Tartan Checks Checked Casual Shirt NEW Powerlook Casual Shirt Rs. 1065Rs. 2599(59% OFF)":
+        - img "Powerlook Men Tartan Checks Checked Casual Shirt"
+        - text: NEW
+        - heading "Powerlook" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 1065Rs. 2599(59% OFF)
+    - listitem:
+      - text: 3.9 | 5.9k
+      - link "HIGHLANDER Men Solid Casual Shirt HIGHLANDER Slim Fit Opaque Casual Shirt Rs. 479Rs. 1599(70% OFF)":
+        - img "HIGHLANDER Men Solid Casual Shirt"
+        - heading "HIGHLANDER" [level=3]
+        - heading "Slim Fit Opaque Casual Shirt" [level=4]
+        - text: Rs. 479Rs. 1599(70% OFF)
+    - listitem:
+      - text: 4.3 | 2.7k
+      - link "Style Quotient Women Smart Mandarin Collar Solid Cotton Formal Shirt Style Quotient Women Cotton Formal Shirt Rs. 611Rs. 1199(49% OFF)":
+        - img "Style Quotient Women Smart Mandarin Collar Solid Cotton Formal Shirt"
+        - heading "Style Quotient" [level=3]
+        - heading "Women Cotton Formal Shirt" [level=4]
+        - text: Rs. 611Rs. 1199(49% OFF)
+    - listitem:
+      - text: 4.1 | 1.6k AD
+      - link "Powerlook Men Vertical Striped Button-Down Collar Casual Shirt Powerlook Men Striped Casual Shirt Rs. 1025Rs. 2699(62% OFF)":
+        - img "Powerlook Men Vertical Striped Button-Down Collar Casual Shirt"
+        - heading "Powerlook" [level=3]
+        - heading "Men Striped Casual Shirt" [level=4]
+        - text: Rs. 1025Rs. 2699(62% OFF)
+    - listitem:
+      - text: 4.2 | 51.7k
+      - link "Roadster Men Olive Green Cotton Casual Shirt Roadster Cotton Casual Shirt Rs. 560Rs. 999(44% OFF)":
+        - img "Roadster Men Olive Green Cotton Casual Shirt"
+        - heading "Roadster" [level=3]
+        - heading "Cotton Casual Shirt" [level=4]
+        - text: Rs. 560Rs. 999(44% OFF)
+    - listitem:
+      - text: 4.7 | 18
+      - link "United Colors of Benetton Boys Opaque Printed Casual Shirt United Colors of Benetton Opaque Casual Shirt Rs. 1079Rs. 1999(46% OFF)":
+        - img "United Colors of Benetton Boys Opaque Printed Casual Shirt"
+        - heading "United Colors of Benetton" [level=3]
+        - heading "Opaque Casual Shirt" [level=4]
+        - text: Rs. 1079Rs. 1999(46% OFF)
+    - listitem:
+      - text: 4.1 | 2.4k AD
+      - link "Aldeno Button-Down Collar Oxford Cotton Casual Regular Fit Shirt Aldeno Oxford Cotton Casual Shirt Rs. 1319Rs. 3999(67% OFF)":
+        - img "Aldeno Button-Down Collar Oxford Cotton Casual Regular Fit Shirt"
+        - heading "Aldeno" [level=3]
+        - heading "Oxford Cotton Casual Shirt" [level=4]
+        - text: Rs. 1319Rs. 3999(67% OFF)
+    - listitem:
+      - text: 4.5 | 481
+      - link "Allen Solly Junior Boys Pure Cotton Casual Shirt Rs. 937Rs. 1399(33% OFF)":
+        - heading "Allen Solly Junior" [level=3]
+        - heading "Boys Pure Cotton Casual Shirt" [level=4]
+        - text: Rs. 937Rs. 1399(33% OFF)
+    - listitem:
+      - text: 4.3 | 63.1k
+      - link "Mast & Harbour Men Slim Fit Casual Shirt Rs. 585Rs. 1999(71% OFF)":
+        - heading "Mast & Harbour" [level=3]
+        - heading "Men Slim Fit Casual Shirt" [level=4]
+        - text: Rs. 585Rs. 1999(71% OFF)
+    - listitem:
+      - text: 4.4 | 19 AD
+      - link "NEW Powerlook Casual Shirt Rs. 1099Rs. 2299(52% OFF)":
+        - text: NEW
+        - heading "Powerlook" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 1099Rs. 2299(52% OFF)
+    - listitem:
+      - text: 4 | 2.5k
+      - link "HERE&NOW Women Cotton Casual Shirt Rs. 748Rs. 2299(67% OFF)":
+        - heading "HERE&NOW" [level=3]
+        - heading "Women Cotton Casual Shirt" [level=4]
+        - text: Rs. 748Rs. 2299(67% OFF)
+    - listitem:
+      - link "NEW TERROFAB Casual Shirt Rs. 1249":
+        - text: NEW
+        - heading "TERROFAB" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 1249
+    - listitem:
+      - text: AD
+      - link "HIGHLANDER Casual Shirt Rs. 985Rs. 3399(71% OFF) Only Few Left!":
+        - heading "HIGHLANDER" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 985Rs. 3399(71% OFF) Only Few Left!
+    - listitem:
+      - text: 4.2 | 1.2k
+      - link "VOLTEDGE Oversized Cotton Casual Shirt Rs. 1090Rs. 1999(45% OFF)":
+        - heading "VOLTEDGE" [level=3]
+        - heading "Oversized Cotton Casual Shirt" [level=4]
+        - text: Rs. 1090Rs. 1999(45% OFF)
+    - listitem:
+      - text: 4.4 | 95
+      - link "Roadster Pure Cotton Casual Shirt Rs. 612Rs. 1699(64% OFF)":
+        - heading "Roadster" [level=3]
+        - heading "Pure Cotton Casual Shirt" [level=4]
+        - text: Rs. 612Rs. 1699(64% OFF)
+    - listitem:
+      - text: 3.9 | 191 AD
+      - link "Powerlook Men Checked Casual Shirt Rs. 1241Rs. 2699(54% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Men Checked Casual Shirt" [level=4]
+        - text: Rs. 1241Rs. 2699(54% OFF)
+    - listitem:
+      - text: 4.3 | 20k
+      - link "Style Quotient Women Formal Shirt Rs. 599Rs. 1499(60% OFF)":
+        - heading "Style Quotient" [level=3]
+        - heading "Women Formal Shirt" [level=4]
+        - text: Rs. 599Rs. 1499(60% OFF)
+    - listitem:
+      - text: 4.1 | 62.3k
+      - link "Roadster Printed Casual Shirt Rs. 549Rs. 1499(63% OFF)":
+        - heading "Roadster" [level=3]
+        - heading "Printed Casual Shirt" [level=4]
+        - text: Rs. 549Rs. 1499(63% OFF)
+    - listitem:
+      - text: 4.3 | 166 AD
+      - link "Powerlook Men Solid Cotton Casual Shirt Rs. 1322Rs. 2699(51% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Men Solid Cotton Casual Shirt" [level=4]
+        - text: Rs. 1322Rs. 2699(51% OFF)
+    - listitem:
+      - text: 3.7 | 118
+      - link "Roadster Sheer Casual Shirt Rs. 559Rs. 1599(65% OFF)":
+        - heading "Roadster" [level=3]
+        - heading "Sheer Casual Shirt" [level=4]
+        - text: Rs. 559Rs. 1599(65% OFF)
+    - listitem:
+      - text: 4.3 | 3.4k
+      - link "HERE&NOW Slim Fit Cotton Casual Shirt Rs. 799Rs. 2499(68% OFF)":
+        - heading "HERE&NOW" [level=3]
+        - heading "Slim Fit Cotton Casual Shirt" [level=4]
+        - text: Rs. 799Rs. 2499(68% OFF)
+    - listitem:
+      - text: 4.1 | 1.6k AD
+      - link "Powerlook Men Striped Casual Shirt Rs. 1199Rs. 1999(40% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Men Striped Casual Shirt" [level=4]
+        - text: Rs. 1199Rs. 1999(40% OFF)
+    - listitem:
+      - text: 4.4 | 13.3k
+      - link "HIGHLANDER Slim Fit Striped Casual Shirt Rs. 593Rs. 1799(67% OFF)":
+        - heading "HIGHLANDER" [level=3]
+        - heading "Slim Fit Striped Casual Shirt" [level=4]
+        - text: Rs. 593Rs. 1799(67% OFF)
+    - listitem:
+      - text: 5 | 5
+      - link "Marks & Spencer Casual Shirt Rs. 1214Rs. 1499(19% OFF) Only Few Left!":
+        - heading "Marks & Spencer" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 1214Rs. 1499(19% OFF) Only Few Left!
+    - listitem:
+      - text: 4.1 | 406 AD
+      - link "Powerlook Opaque Casual Shirt Rs. 1099Rs. 2199(50% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Opaque Casual Shirt" [level=4]
+        - text: Rs. 1099Rs. 2199(50% OFF)
+    - listitem:
+      - text: 4.5 | 45
+      - link "United Colors of Benetton Boys Cotton Casual Shirt Rs. 974Rs. 1499(35% OFF)":
+        - heading "United Colors of Benetton" [level=3]
+        - heading "Boys Cotton Casual Shirt" [level=4]
+        - text: Rs. 974Rs. 1499(35% OFF)
+    - listitem:
+      - link "NEW Kites Club Satin Slim Fit Casual Shirt Rs. 899Rs. 1999(55% OFF) Only Few Left!":
+        - text: NEW
+        - heading "Kites Club" [level=3]
+        - heading "Satin Slim Fit Casual Shirt" [level=4]
+        - text: Rs. 899Rs. 1999(55% OFF) Only Few Left!
+    - listitem:
+      - text: 4.2 | 1.1k AD
+      - link "Powerlook Men Textured Casual Shirt Rs. 1349Rs. 2699(50% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Men Textured Casual Shirt" [level=4]
+        - text: Rs. 1349Rs. 2699(50% OFF)
+    - listitem:
+      - text: 4.2 | 257
+      - link "PURYS WORKSPACE Women Solid Formal Shirt Rs. 699Rs. 1999(65% OFF)":
+        - heading "PURYS WORKSPACE" [level=3]
+        - heading "Women Solid Formal Shirt" [level=4]
+        - text: Rs. 699Rs. 1999(65% OFF)
+    - listitem:
+      - text: 4.3 | 1.2k
+      - link "glitchez Crinkled Drop-Shoulder Shirt Rs. 560Rs. 1699(67% OFF)":
+        - heading "glitchez" [level=3]
+        - heading "Crinkled Drop-Shoulder Shirt" [level=4]
+        - text: Rs. 560Rs. 1699(67% OFF)
+    - listitem:
+      - text: 4.6 | 16 AD
+      - link "Nautica Pure Cotton Casual Shirt Rs. 1061Rs. 1799(41% OFF)":
+        - heading "Nautica" [level=3]
+        - heading "Pure Cotton Casual Shirt" [level=4]
+        - text: Rs. 1061Rs. 1799(41% OFF)
+    - listitem:
+      - text: 4.2 | 19.5k
+      - link "Roadster Pure Cotton Casual Shirts Rs. 649Rs. 1999(68% OFF)":
+        - heading "Roadster" [level=3]
+        - heading "Pure Cotton Casual Shirts" [level=4]
+        - text: Rs. 649Rs. 1999(68% OFF)
+    - listitem:
+      - text: 4.7 | 6
+      - link "Allen Solly Junior Casual Shirt Rs. 867Rs. 1399(38% OFF)":
+        - heading "Allen Solly Junior" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 867Rs. 1399(38% OFF)
+    - listitem:
+      - text: 4.1 | 696 AD
+      - link "Powerlook Men Checked Casual Shirt Rs. 1151Rs. 1799(36% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Men Checked Casual Shirt" [level=4]
+        - text: Rs. 1151Rs. 1799(36% OFF)
+    - listitem:
+      - text: 4.3 | 2.5k
+      - link "Roadster Men Cotton Casual Shirt Rs. 495Rs. 1599(69% OFF)":
+        - heading "Roadster" [level=3]
+        - heading "Men Cotton Casual Shirt" [level=4]
+        - text: Rs. 495Rs. 1599(69% OFF)
+    - listitem:
+      - text: 4.3 | 343
+      - link "HELLCAT Boys Cotton Casual Shirt Rs. 399Rs. 1999(80% OFF)":
+        - heading "HELLCAT" [level=3]
+        - heading "Boys Cotton Casual Shirt" [level=4]
+        - text: Rs. 399Rs. 1999(80% OFF)
+    - listitem:
+      - text: 4.4 | 2.3k AD
+      - link "DAMENSCH Constant Pique Cotton Shirt Rs. 1245Rs. 1499(17% OFF)":
+        - heading "DAMENSCH" [level=3]
+        - heading "Constant Pique Cotton Shirt" [level=4]
+        - text: Rs. 1245Rs. 1499(17% OFF)
+    - listitem:
+      - text: 4.4 | 12.6k
+      - link "Roadster Oversized Pure Cotton Shirt Rs. 612Rs. 1799(66% OFF)":
+        - heading "Roadster" [level=3]
+        - heading "Oversized Pure Cotton Shirt" [level=4]
+        - text: Rs. 612Rs. 1799(66% OFF)
+    - listitem:
+      - text: 4.3 | 462
+      - link "Tokyo Talkies Women Solid Casual Shirt Rs. 529Rs. 1399(62% OFF)":
+        - heading "Tokyo Talkies" [level=3]
+        - heading "Women Solid Casual Shirt" [level=4]
+        - text: Rs. 529Rs. 1399(62% OFF)
+    - listitem:
+      - text: 4.4 | 64 AD
+      - link "Powerlook Casual Shirt Rs. 1259Rs. 2799(55% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 1259Rs. 2799(55% OFF)
+    - listitem:
+      - text: 4.3 | 20k
+      - link "Style Quotient Women Formal Shirt Rs. 599Rs. 1499(60% OFF)":
+        - heading "Style Quotient" [level=3]
+        - heading "Women Formal Shirt" [level=4]
+        - text: Rs. 599Rs. 1499(60% OFF)
+    - listitem:
+      - link "NEW Guns & Sons Checked Casual Shirt Rs. 750Rs. 2999(75% OFF)":
+        - text: NEW
+        - heading "Guns & Sons" [level=3]
+        - heading "Checked Casual Shirt" [level=4]
+        - text: Rs. 750Rs. 2999(75% OFF)
+    - listitem:
+      - text: 4.1 | 1.2k AD
+      - link "Powerlook Men Solid Cotton Casual Shirt Rs. 1430Rs. 2699(47% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Men Solid Cotton Casual Shirt" [level=4]
+        - text: Rs. 1430Rs. 2699(47% OFF)
+    - listitem:
+      - text: 4.2 | 37.4k
+      - link "Roadster X Discovery Adventures Shirt Rs. 797Rs. 1699(53% OFF)":
+        - heading "Roadster" [level=3]
+        - heading "X Discovery Adventures Shirt" [level=4]
+        - text: Rs. 797Rs. 1699(53% OFF)
+    - listitem:
+      - text: 4.2 | 4.5k
+      - link "HERE&NOW Printed Casual Shirt Rs. 649Rs. 1999(68% OFF)":
+        - heading "HERE&NOW" [level=3]
+        - heading "Printed Casual Shirt" [level=4]
+        - text: Rs. 649Rs. 1999(68% OFF)
+    - listitem:
+      - text: 4.9 | 7 AD
+      - link "Powerlook Casual Shirt Rs. 1065Rs. 2599(59% OFF)":
+        - heading "Powerlook" [level=3]
+        - heading "Casual Shirt" [level=4]
+        - text: Rs. 1065Rs. 2599(59% OFF)
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+  - list:
+    - listitem: Page 1
+    - listitem: Previous
+    - listitem: Page 1 of 5964
+    - listitem: Next
+  - text: Similar Products ✕
+- paragraph: UPTO ₹200 OFF
+- contentinfo:
+  - heading "Shirts price list" [level=2]
+  - table:
+    - rowgroup:
+      - row "Shirts PRICE (RS)":
+        - cell "Shirts"
+        - cell "PRICE (RS)"
+    - rowgroup:
+      - row "DL Woman Vertical Striped Shirt Collar Cotton Wrap Top Rs. 1449":
+        - cell "DL Woman Vertical Striped Shirt Collar Cotton Wrap Top":
+          - link "DL Woman Vertical Striped Shirt Collar Cotton Wrap Top"
+        - cell "Rs. 1449"
+      - row "HERE&NOW Women Oversized Fit Solid Spread Collar Cotton Casual Shirt Rs. 748":
+        - cell "HERE&NOW Women Oversized Fit Solid Spread Collar Cotton Casual Shirt":
+          - link "HERE&NOW Women Oversized Fit Solid Spread Collar Cotton Casual Shirt"
+        - cell "Rs. 748"
+      - row "HIGHLANDER Men Solid Casual Shirt Rs. 479":
+        - cell "HIGHLANDER Men Solid Casual Shirt":
+          - link "HIGHLANDER Men Solid Casual Shirt"
+        - cell "Rs. 479"
+      - row "Style Quotient Women Smart Mandarin Collar Solid Cotton Formal Shirt Rs. 611":
+        - cell "Style Quotient Women Smart Mandarin Collar Solid Cotton Formal Shirt":
+          - link "Style Quotient Women Smart Mandarin Collar Solid Cotton Formal Shirt"
+        - cell "Rs. 611"
+      - row "Roadster Men Olive Green Cotton Casual Shirt Rs. 560":
+        - cell "Roadster Men Olive Green Cotton Casual Shirt":
+          - link "Roadster Men Olive Green Cotton Casual Shirt"
+        - cell "Rs. 560"
+      - row "United Colors of Benetton Boys Opaque Printed Casual Shirt Rs. 1079":
+        - cell "United Colors of Benetton Boys Opaque Printed Casual Shirt":
+          - link "United Colors of Benetton Boys Opaque Printed Casual Shirt"
+        - cell "Rs. 1079"
+      - row "Allen Solly Junior Boys Pure Cotton Casual Shirt Rs. 937":
+        - cell "Allen Solly Junior Boys Pure Cotton Casual Shirt":
+          - link "Allen Solly Junior Boys Pure Cotton Casual Shirt"
+        - cell "Rs. 937"
+      - row "Mast & Harbour Men Pink & White Slim Fit Striped Casual Shirt Rs. 585":
+        - cell "Mast & Harbour Men Pink & White Slim Fit Striped Casual Shirt":
+          - link "Mast & Harbour Men Pink & White Slim Fit Striped Casual Shirt"
+        - cell "Rs. 585"
+      - row "HERE&NOW Women Oversized Fit Spread Collar Textured Cotton Casual Shirt Rs. 748":
+        - cell "HERE&NOW Women Oversized Fit Spread Collar Textured Cotton Casual Shirt":
+          - link "HERE&NOW Women Oversized Fit Spread Collar Textured Cotton Casual Shirt"
+        - cell "Rs. 748"
+      - row "TERROFAB Men Standard Casual Shirt Rs. 1249":
+        - cell "TERROFAB Men Standard Casual Shirt":
+          - link "TERROFAB Men Standard Casual Shirt"
+        - cell "Rs. 1249"
+  - text: Data last updated on 17/03/2026
+  - heading "buy Shirts" [level=2]
+  - paragraph:
+    - strong
+  - heading "FABULOUS SHIRTS FOR THE FASHION-FORWARD" [level=3]:
+    - strong: FABULOUS SHIRTS FOR THE FASHION-FORWARD
+  - strong
+  - paragraph
+  - paragraph:
+    - text: Gone are the days when shirts were considered apt only for a formal environment. Aware of this change in fashion choices, Myntra brings you a line of smart shirts online for fashion-forward women, men, boys and girls. Be it regular work wear, a boardroom presentation, a semi-formal party, a dinner date or a trip to your favourite holiday destinations; Myntra has the perfect option for you. At Myntra, you are offered a wide variety of shirts with price options that are quite affordable. While you are checking out our collection of shirts online, you can also look for a sharp pair of trousers,
+    - link "jeans"
+    - text: and suits to stock up on ensemble options in one go.
+  - paragraph:
+    - strong: THE SHIRTS ONLINE SHOPPING GUIDE
+  - paragraph: At Myntra, our exclusive collection of shirt brands features a wide number of patterns, colours, cuts and styles. In terms of fabrics, our collection of shirts online include great options in cotton, poly-cotton, crepe, georgette, linen, chiffon, polyester, satin, silk and more. You can even buy shirts in the kind of fit that you would like such as regular, boxy, skinny, tailored or slim-fit versions.
+  - paragraph: We now progress towards the most important stage of your shirt shopping journey - the selection of right patterns that suit you the most. Checks, solids and stripes are the most popular options, with men and women opting for one of them as their oft-repeated personal style. You can figure out yours as well. You can also look at faded, printed and self-design shirts online which offer you many popular ensemble alternatives.
+  - paragraph: If you thought that the popular button-down collars were the only options for your neckline, think again. Browse through Myntra’s range of Peter Pan collars, cutaway and wingtip collars which offer smart alternatives. The mandarin collar shirts with their eastern appeal are versatile enough to be worn for both formal and casual occasions. For a preppy look, opt for hooded collars with drawstrings. Club collars, as the name suggests, are great for creating a standout image at parties. Or you can simply go collarless with our collection of cool casual shirts online.
+  - paragraph:
+    - strong: UNLIMITED STYLE OPTIONS WITH SMART SHIRTS ONLINE
+  - paragraph: "Shirts are quite versatile when worn the right way. Here are some style suggestions on how to wear shirts for different occasions:"
+  - paragraph:
+    - text: Plaid or checked shirts for men can be worn in a number of ways to achieve both casual and formal looks. Simply pair them up with jeans and loafers for a summer outing. Or try a laid-back winter look; choose a layered option with
+    - link "T-shirts"
+    - text: and jackets. A pair of light blue or faded jeans and trainers, along with a messenger bag offer, give your look a neat finish.
+  - paragraph:
+    - text: Denim shirts for men are classics which shall always remain trendy. Make your own casual statement with a long denim shirt with folded up sleeves, along with dark coloured jeans. Pair the outfit with dark boots and top it off with a skull cap. You can even wear a cardigan on top of your
+    - link "denim shirt"
+    - text: for chilly weather.
+  - paragraph:
+    - text: Ladies out there, confused on how to get ready in a snap for an impromptu outing with friends? Choose your favourite shirt and wear them untucked with a pair of skinny jeans. Wear round-toe flats and jazz it up with chunky bangles or
+    - link "bracelets"
+    - text: . Carry your valuables in your favourite tote and you are done. This outfit provides you with the best of both worlds when it comes to comfort and style.
+  - paragraph: Take your pick from some of the stylish formal shirt brands to make a smart statement at work. One style option you can opt for is mandarin neck collars that are paired with your favourite pencil skirt and strappy block heels. Or opt for a bright solid shirt and wear it with dark trousers and pumps. Women can also go for matte-finish makeup for a sharp look. To give your formal look a sharp finish, choose studs from Myntra’s stunning collection of earrings online.
+  - paragraph: Myntra’s collection of shirts online also include cute options for kids. You can select any casual, formal or party shirts for your little boys and girls. Go all out with their style preferences and pick their favourite from different varieties of prints, checks, stripes and patterns.
+  - paragraph:
+    - strong
+  - heading "BUY SHIRTS ONLINE WITH EASE" [level=3]:
+    - strong: BUY SHIRTS ONLINE WITH EASE
+  - strong
+  - paragraph
+  - paragraph:
+    - text: If there is one place where you can buy shirts online with complete convenience, it is at Myntra. Myntra brings to you simplified browsing and payment processes that ensure an enjoyable shopping experience without any hindrances. The fantastic array of shirt brands Myntra offers feature multiple style options which cater to several different needs, so you find shirts that perfectly suit your personal style. While you are doing so, you can also check out at other interesting varieties from our clothing range including T-shirts, dresses, skirts,
+    - link "jackets"
+    - text: ", sweaters, sweatshirts and more."
+  - heading "Buy Affordable Shirts Online" [level=2]
+  - listitem:
+    - link "Tinted Men White Comfort Printed Pure Cotton Casual Shirt"
+  - listitem:
+    - link "U.S. Polo Assn. U S Polo Assn Men Solid Tailored Fit Pure Cotton Casual Shirt"
+  - listitem:
+    - link "Levis Men Maroon Pure Cotton Slim Fit Casual Shirt"
+  - listitem:
+    - link "Wrogn Men Navy Blue Slim Fit Striped Casual Shirt"
+  - listitem:
+    - link "Roadster Men Blue Printed Casual Sustainable Shirt"
+  - listitem:
+    - link "Tistabene Men Blue & Red Printed Casual Shirt"
+  - listitem:
+    - link "H&M Men Red & Black Checked Relaxed Fit Pure Cotton Twill Shirt"
+  - paragraph:
+    - strong: "SHOP BY BRAND:"
+  - paragraph:
+    - link "Bewakoof"
+    - text: "|"
+    - link "Zivame"
+    - text: "|"
+    - link "Levis"
+    - text: "|"
+    - link "Manyavar"
+    - text: "|"
+    - link "Selected"
+    - text: "|"
+    - link "Skechers"
+    - text: "|"
+    - link "Hopscotch"
+    - text: "|"
+    - link "Jockey"
+    - text: "|"
+    - link "Marks & Spencer"
+    - text: "|"
+    - link "Louis Philippe"
+    - text: "|"
+    - link "Andamen"
+    - text: "|"
+    - link "Tommy Hilfiger"
+    - text: "|"
+    - link "The Souled Store"
+    - text: "|"
+    - link "WineRed"
+    - text: "|"
+    - link "Asics"
+    - text: "|"
+    - link "Monte Carlo"
+    - text: "|"
+    - link "Under Armour"
+    - text: "|"
+    - link "Basics"
+    - text: "|"
+    - link "Chumbak"
+    - text: "|"
+    - link "French Crown"
+    - text: "|"
+    - link "Lacoste"
+    - text: "|"
+    - link "Lee Cooper"
+    - text: "|"
+    - link "Ritu Kumar"
+  - paragraph:
+    - strong: "Shop Shirts By Color:"
+  - paragraph:
+    - link "Blue Shirt For Men"
+    - text: "|"
+    - link "Black Shirt For Men"
+    - text: "|"
+    - link "Black Shirt For Girls"
+    - text: "|"
+    - link "Black Shirts Boys"
+    - text: "|"
+    - link "Pink Shirts For Girls"
+  - paragraph
+  - 'heading "VIDEO: How to Tuck in a Shirt Properly - Men''s Style Guide" [level=3]'
+  - paragraph: At Myntra, our exclusive collection of shirt brands features a wide number of patterns, colours, cuts and styles.
+  - paragraph:
+    - link "ONLINE SHOPPING"
+  - link "Men"
+  - link "Women"
+  - link "Kids"
+  - link "Home"
+  - link "Beauty"
+  - link "Genz"
+  - link "Gift Cards"
+  - link "Myntra Insider"
+  - paragraph: USEFUL LINKS
+  - link "Blog"
+  - link "Careers"
+  - link "Site Map"
+  - link "Corporate Information"
+  - link "Whitehat"
+  - link "Cleartrip"
+  - link "Myntra Global"
+  - paragraph: CUSTOMER POLICIES
+  - link "Contact Us"
+  - link "FAQ"
+  - link "T&C"
+  - link "Terms Of Use"
+  - link "Track Orders"
+  - link "Shipping"
+  - link "Cancellation"
+  - link "Privacy policy"
+  - link "Grievance Redressal"
+  - link "FSSAI Food Safety Connect app"
+  - paragraph: EXPERIENCE MYNTRA APP ON MOBILE
+  - link
+  - link
+  - text: KEEP IN TOUCH
+  - link
+  - link
+  - link
+  - link
+  - strong: 100% ORIGINAL
+  - text: guarantee for all products at myntra.com
+  - strong: Return within 14days
+  - text: of receiving your order
+  - separator
+  - text: POPULAR SEARCHES
+  - link "Shorts |"
+  - link "Jeans |"
+  - link "Party Wear |"
+  - link "Jackets |"
+  - link "Sherwani |"
+  - link "Jumpsuits |"
+  - link "Men Shirt |"
+  - link "Track Pants |"
+  - link "Ripped Jeans |"
+  - link "Coats |"
+  - link "Men Tshirts |"
+  - link "Capris |"
+  - link "Biker Jackets |"
+  - link "Shrugs |"
+  - link "Tshirts |"
+  - link "Men Kurtas |"
+  - link "Kurta Pyjama |"
+  - link "Sweaters |"
+  - link "Leather Jackets |"
+  - link "Kurtas |"
+  - link "Tracksuits |"
+  - link "Sherwanis |"
+  - link "Wedding Dresses For Men |"
+  - link "Bomber Jackets |"
+  - link "Men Shirts |"
+  - link "Distressed Jeans |"
+  - link "Streetwear |"
+  - link "Jerseys |"
+  - link "Cricket Tshirts |"
+  - link "Football Jerseys |"
+  - link "Pants |"
+  - link "Rain Jackets |"
+  - link "Chinos |"
+  - link "Cargo Pants |"
+  - link "Men Innerwear |"
+  - link "Boxers |"
+  - link "Vests |"
+  - link "Men Trunks |"
+  - link "Thongs |"
+  - link "Sportswear |"
+  - link "Gym Wear |"
+  - link "Sweatshirts |"
+  - link "Men T Shirts |"
+  - link "Men Trousers |"
+  - link "Men Jackets |"
+  - link "Men Sweaters |"
+  - link "Men Shrugs |"
+  - link "Men Jeans |"
+  - link "Men Track Pants |"
+  - link "Myntra Fashion Show"
+  - text: In case of any concern,
+  - link "Contact Us"
+  - text: © 2026 www.myntra.com. All rights reserved.
+  - link "A Flipkart company"
+```
+
+# Test source
+
+```ts
+   1 | const { expect } = require("@playwright/test");
+   2 |
+   3 | // HomePage class using Playwright's Page Object Model (POM) pattern
+   4 | exports.HomePage = class HomePage {
+   5 |     constructor(page) {
+   6 |       this.page = page;
+   7 |   
+   8 |       // Define locators for Flipkart.
+   9 |       this.clickLoginCloseButton = page.getByRole('button', { name: '✕' });
+  10 |       this.clickSearchBar = page.getByRole('textbox', { name: 'Search for Products, Brands' });
+  11 |       this.clickFirstsuggestion = page.getByRole('link', { name: 'mobiles 5g in Mobiles' });
+  12 |       this.clickFirstProduct = page.getByRole('link', { name: 'Bestseller MOTOROLA g57 power' })
+  13 |       this.clickAddToCartIcon = page.getByRole('button', { name: /add to cart/i });
+  14 |       this.cartIcon = page.getByRole('link', { name: 'Cart 1 Cart' });
+  15 |       this.verifyProductInCart = this.page.getByText('MOTOROLA g57 power 5G');
+  16 |
+  17 |       //Define locators for Myntra
+  18 |       this.SearchBar = page.getByRole('textbox', { name: 'Search for products, brands' });
+  19 |       this.SelectSuggestion = page.getByText('Shirts For Men');
+  20 |       this.selectProduct = page.getByRole('link', { name: 'Powerlook Men Tartan Checks' });
+  21 |       this.selectSize = page.getByRole('button', { name: '42' });
+  22 |       this.addToCartButton = page.getByText('ADD TO BAG'); 
+  23 |       
+  24 |       
+  25 |     }
+  26 |
+  27 |   
+  28 |     /*
+  29 |      * Navigate to the given URL and handle the "Yes" confirmation button
+  30 |      * @param {string} url - The URL to navigate to
+  31 |      */
+  32 |     async gotoUrl(url) {
+  33 |       await this.page.goto(url);
+  34 |       //await this.clickLoginCloseButton.waitFor({ state: 'visible' });
+  35 |       //await this.clickLoginCloseButton.click({ timeout: 60000 });
+  36 |     }
+  37 |
+  38 |     async AddTocart (productName) {
+  39 |       await this.SearchBar.waitFor({ state: 'visible' });
+  40 |       await this.SearchBar.fill(productName);
+  41 |       await this.page.keyboard.press('Enter');
+  42 |       await this.page.waitForTimeout(5000);
+  43 |       //await this.SelectSuggestion.waitFor({ state: 'visible' });
+  44 |       //await this.SelectSuggestion.click();
+  45 |       //await this.page.waitForTimeout(5000);
+> 46 |       await this.selectProduct.waitFor({ state: 'visible' });
+     |                                ^ Error: locator.waitFor: Error: strict mode violation: getByRole('link', { name: 'Powerlook Men Tartan Checks' }) resolved to 2 elements:
+  47 |       await this.selectProduct.click();
+  48 |       console.log('Product is searched and product details page is displayed');
+  49 |       await this.selectSize.waitFor({ state: 'visible' });
+  50 |       await this.selectSize.click();
+  51 |       await this.page.waitForTimeout(5000);
+  52 |       await this.addToCartButton.waitFor({ state: 'visible' });
+  53 |       await this.addToCartButton.click();
+  54 |       console.log('Product is added to cart');
+  55 |     }
+  56 |
+  57 |     /*async AddProduct(productName) { 
+  58 |
+  59 |       await this.clickSearchBar.waitFor({ state: 'visible' });
+  60 |       await this.clickSearchBar.fill(productName);
+  61 |       await this.page.waitForTimeout(5000);
+  62 |       await this.clickFirstsuggestion.waitFor({ state: 'visible' });
+  63 |       await this.clickFirstsuggestion.click();
+  64 |       await this.page.waitForTimeout(5000);
+  65 |       await this.clickFirstProduct.waitFor({ state: 'visible' });
+  66 |       await this.clickFirstProduct.click();
+  67 |       console.log('Product is searched and product details page is displayed');
+  68 |
+  69 |     }
+  70 |
+  71 |     async AddProductToCart() {
+  72 |
+  73 |
+  74 |       await this.clickAddToCartIcon.waitFor({ state: 'visible' });
+  75 |       await this.clickAddToCartIcon.click();
+  76 |       console.log('Product is added to cart');
+  77 |       await this.cartIcon.waitFor({ state: 'visible' });
+  78 |       await this.cartIcon.click();
+  79 |       console.log('Cart page is displayed');
+  80 |       await this.VerifyProductInCart.waitFor({ state: 'visible' });
+  81 |       console.log('Product is verified in cart');
+  82 |     }}*/
+  83 |   
+  84 |     /**
+  85 |      * Wait for and click the "Login to your account" button
+  86 |      */
+  87 |
+  88 |   }
+  89 |    
+```

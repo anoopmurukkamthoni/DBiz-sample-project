@@ -1,0 +1,821 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Goto homepage and add a product to cart
+- Location: C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:12:6
+
+# Error details
+
+```
+Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('div:nth-child(17) > .asbjxx > div > div > div > div > div > div > div > div > div > .css-g5y9jx > svg') to be visible
+
+    at HomePage.AddProductToCart (C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\pages\homePage.js:48:37)
+    at C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:31:20
+```
+
+# Page snapshot
+
+```yaml
+- link "Flipkart":
+  - img "Flipkart"
+- link "Explore Plus":
+  - text: Explore Plus
+  - img
+- textbox "Search for products, brands and more": mobiles 5g
+- button:
+  - img
+- link "Login"
+- link "Become a Seller"
+- text: More
+- img
+- link "Cart":
+  - img
+  - text: Cart
+- text: Electronics
+- img
+- text: TVs & Appliances
+- img
+- text: Men
+- img
+- text: Women
+- img
+- text: Baby & Kids
+- img
+- text: Home & Furniture
+- img
+- text: Sports, Books & More
+- img
+- link "Flights"
+- link "Offer Zone"
+- text: Filters CATEGORIES
+- img
+- link "Mobiles & Accessories"
+- img
+- link "Mobiles"
+- text: Brand
+- img
+- img
+- textbox "Search Brand"
+- text: Apple Google MOTOROLA vivo OPPO Infinix 139 MORE Ram
+- img
+- text: 1 GB and Below 1GB and Below 2 GB 3 GB 4 GB 6 GB 8 GB and Above Internal Storage
+- img
+- text: Battery Capacity
+- img
+- text: Processor Brand
+- img
+- text: Price . . . . . .
+- combobox:
+  - option "Min" [selected]
+  - option "₹10000"
+  - option "₹15000"
+  - option "₹20000"
+  - option "₹30000"
+- text: to
+- combobox:
+  - option "₹10000"
+  - option "₹15000"
+  - option "₹20000"
+  - option "₹30000"
+  - option "₹30000+" [selected]
+- text: Speciality
+- img
+- text: Clock Speed
+- img
+- text: Resolution Type
+- img
+- text: Operating System
+- img
+- text: Screen Size
+- img
+- text: Type
+- img
+- text: Sim Type
+- img
+- text: Customer Ratings
+- img
+- text: Primary Camera
+- img
+- text: Discount
+- img
+- text: 50% or more 40% or more 30% or more 20% or more 10% or more Secondary Camera
+- img
+- text: Number of Cores
+- img
+- img
+- text: "? Operating System Version Name"
+- img
+- text: Offers
+- img
+- text: No Cost EMI Special Price Buy More, Save More Features
+- img
+- text: Network Type
+- img
+- text: GST Invoice Available
+- img
+- text: Availability
+- img
+- link "Need help? Help me decide Buying Guide":
+  - text: Need help? Help me decide
+  - img
+  - img "Buying Guide"
+- link "Home"
+- img
+- link "Mobiles & Accessories"
+- img
+- link "Mobiles"
+- text: Showing 1 – 24 of 9,784 results for "mobiles 5g" Sort By Relevance Popularity Price -- Low to High Price -- High to Low Newest First
+- link "Bestseller MOTOROLA g57 power 5G (Pantone Fluidity, 128 GB) Add to Compare MOTOROLA g57 power 5G (Pantone Fluidity, 128 GB) 4.4 27,207 Ratings & 1,433 Reviews • 8 GB RAM | 128 GB ROM • 17.07 cm (6.72 inch) Full HD+ Display • 50MP + 8MP | 8MP Front Camera • 7000 mAh Battery • 6s Gen 4 Processor • 1 Year Warranty on Handset and 6 Months Warranty on Accessories ₹14,999 ₹17,999 16% off Upto ₹11,700 Off on Exchange Bank Offer":
+  - text: Bestseller
+  - img "MOTOROLA g57 power 5G (Pantone Fluidity, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA g57 power 5G (Pantone Fluidity, 128 GB) 4.4
+  - img
+  - text: 27,207 Ratings & 1,433 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM
+    - listitem: • 17.07 cm (6.72 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 8MP Front Camera
+    - listitem: • 7000 mAh Battery
+    - listitem: • 6s Gen 4 Processor
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on Accessories
+  - text: ₹14,999 ₹17,999 16% off
+  - img
+  - text: Upto ₹11,700 Off on Exchange Bank Offer
+- link "vivo T3 Pro 5G (Sandstone Orange, 256 GB) Add to Compare vivo T3 Pro 5G (Sandstone Orange, 256 GB) 4.5 93,131 Ratings & 5,642 Reviews • 8 GB RAM | 256 GB ROM • 17.2 cm (6.77 inch) Full HD+ AMOLED Display • 50MP + 8MP | 16MP Front Camera • 5500 mAh Battery • Snapdragon 7 Gen 3 Processor • 1 Year Warranty on Handset and 6 Months Warranty on Accessories ₹24,999 ₹31,999 21% off Only 3 left Upto ₹20,050 Off on Exchange":
+  - img "vivo T3 Pro 5G (Sandstone Orange, 256 GB)"
+  - text: Add to Compare
+  - img
+  - text: vivo T3 Pro 5G (Sandstone Orange, 256 GB) 4.5
+  - img
+  - text: 93,131 Ratings & 5,642 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 256 GB ROM
+    - listitem: • 17.2 cm (6.77 inch) Full HD+ AMOLED Display
+    - listitem: • 50MP + 8MP | 16MP Front Camera
+    - listitem: • 5500 mAh Battery
+    - listitem: • Snapdragon 7 Gen 3 Processor
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on Accessories
+  - text: ₹24,999 ₹31,999 21% off
+  - img
+  - text: Only 3 left Upto ₹20,050 Off on Exchange
+- link "MOTOROLA g57 power 5G (Pantone Regatta, 128 GB) Add to Compare MOTOROLA g57 power 5G (Pantone Regatta, 128 GB) 4.4 27,207 Ratings & 1,433 Reviews • 8 GB RAM | 128 GB ROM • 17.07 cm (6.72 inch) Full HD+ Display • 50MP + 8MP | 8MP Front Camera • 7000 mAh Battery • 6s Gen 4 Processor • 1 Year Warranty on Handset and 6 Months Warranty on Accessories ₹14,999 ₹17,999 16% off Upto ₹11,700 Off on Exchange Bank Offer":
+  - img "MOTOROLA g57 power 5G (Pantone Regatta, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA g57 power 5G (Pantone Regatta, 128 GB) 4.4
+  - img
+  - text: 27,207 Ratings & 1,433 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM
+    - listitem: • 17.07 cm (6.72 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 8MP Front Camera
+    - listitem: • 7000 mAh Battery
+    - listitem: • 6s Gen 4 Processor
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on Accessories
+  - text: ₹14,999 ₹17,999 16% off
+  - img
+  - text: Upto ₹11,700 Off on Exchange Bank Offer
+- link "MOTOROLA g35 5G (Midnight Black, 128 GB) Add to Compare MOTOROLA g35 5G (Midnight Black, 128 GB) 4.2 1,29,195 Ratings & 7,792 Reviews • 4 GB RAM | 128 GB ROM | Expandable Upto 1 TB • 17.07 cm (6.72 inch) Full HD+ Display • 50MP + 8MP | 16MP Front Camera • 5000 mAh Battery • T760 Processor • 12 5G Bands with VoNR|4K Video Recording|Vision Booster Technology • 1 Year on Handset and 6 Months on Accessories ₹11,999 ₹12,499 4% off Upto ₹9,200 Off on Exchange Bank Offer":
+  - img "MOTOROLA g35 5G (Midnight Black, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA g35 5G (Midnight Black, 128 GB) 4.2
+  - img
+  - text: 1,29,195 Ratings & 7,792 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 128 GB ROM | Expandable Upto 1 TB
+    - listitem: • 17.07 cm (6.72 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 16MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • T760 Processor
+    - listitem: • 12 5G Bands with VoNR|4K Video Recording|Vision Booster Technology
+    - listitem: • 1 Year on Handset and 6 Months on Accessories
+  - text: ₹11,999 ₹12,499 4% off
+  - img
+  - text: Upto ₹9,200 Off on Exchange Bank Offer
+- link "Samsung Galaxy F06 5G (Lit Violet, 64 GB) Add to Compare Samsung Galaxy F06 5G (Lit Violet, 64 GB) 4.2 43,263 Ratings & 2,624 Reviews • 4 GB RAM | 64 GB ROM | Expandable Upto 1500 GB • 17.02 cm (6.7 inch) HD+ Display • 50MP + 2MP | 8MP Front Camera • 5000 mAh Battery • Dimensity 6300 Processor • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories ₹9,499 ₹13,999 32% off Upto ₹7,150 Off on Exchange Bank Offer":
+  - img "Samsung Galaxy F06 5G (Lit Violet, 64 GB)"
+  - text: Add to Compare
+  - img
+  - text: Samsung Galaxy F06 5G (Lit Violet, 64 GB) 4.2
+  - img
+  - text: 43,263 Ratings & 2,624 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 64 GB ROM | Expandable Upto 1500 GB
+    - listitem: • 17.02 cm (6.7 inch) HD+ Display
+    - listitem: • 50MP + 2MP | 8MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • Dimensity 6300 Processor
+    - listitem: • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories
+  - text: ₹9,499 ₹13,999 32% off
+  - img
+  - text: Upto ₹7,150 Off on Exchange Bank Offer
+- link "MOTOROLA g67 power 5G (Pantone Parachute, 128 GB) Add to Compare MOTOROLA g67 power 5G (Pantone Parachute, 128 GB) 4.4 10,693 Ratings & 585 Reviews • 8 GB RAM | 128 GB ROM • 17.02 cm (6.7 inch) Full HD+ Display • 50MP + 8MP | 32MP Front Camera • 7000 mAh Battery • 7s Gen 2 Processor • 1 Year Warranty on Handset and 6 Months Warranty on Accessories ₹16,999 ₹18,999 10% off Upto ₹13,350 Off on Exchange Bank Offer":
+  - img "MOTOROLA g67 power 5G (Pantone Parachute, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA g67 power 5G (Pantone Parachute, 128 GB) 4.4
+  - img
+  - text: 10,693 Ratings & 585 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM
+    - listitem: • 17.02 cm (6.7 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 32MP Front Camera
+    - listitem: • 7000 mAh Battery
+    - listitem: • 7s Gen 2 Processor
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on Accessories
+  - text: ₹16,999 ₹18,999 10% off
+  - img
+  - text: Upto ₹13,350 Off on Exchange Bank Offer
+- link "realme P3 Lite 5G Charger in the Box (Purple Blossom, 128 GB) Add to Compare realme P3 Lite 5G Charger in the Box (Purple Blossom, 128 GB) 4.3 12,376 Ratings & 483 Reviews • 4 GB RAM | 128 GB ROM | Expandable Upto 2 TB • 16.94 cm (6.67 inch) Display • 32MP Rear Camera | 8MP Front Camera • 6000 mAh Battery • Dimensity 6300 Processor • 1 Year Manufacturer Warranty for Device and 6 Months Manufacturer Warranty for Inbox Accessories ₹12,999 Only few left Upto ₹10,000 Off on Exchange":
+  - img "realme P3 Lite 5G Charger in the Box (Purple Blossom, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: realme P3 Lite 5G Charger in the Box (Purple Blossom, 128 GB) 4.3
+  - img
+  - text: 12,376 Ratings & 483 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 128 GB ROM | Expandable Upto 2 TB
+    - listitem: • 16.94 cm (6.67 inch) Display
+    - listitem: • 32MP Rear Camera | 8MP Front Camera
+    - listitem: • 6000 mAh Battery
+    - listitem: • Dimensity 6300 Processor
+    - listitem: • 1 Year Manufacturer Warranty for Device and 6 Months Manufacturer Warranty for Inbox Accessories
+  - text: ₹12,999
+  - img
+  - text: Only few left Upto ₹10,000 Off on Exchange
+- link "Samsung Galaxy F06 5G (Bahama Blue, 64 GB) Add to Compare Samsung Galaxy F06 5G (Bahama Blue, 64 GB) 4.2 43,263 Ratings & 2,624 Reviews • 4 GB RAM | 64 GB ROM | Expandable Upto 1500 GB • 17.02 cm (6.7 inch) HD+ Display • 50MP + 2MP | 8MP Front Camera • 5000 mAh Battery • Dimensity 6300 Processor • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories ₹9,499 ₹12,499 24% off Only few left Upto ₹7,150 Off on Exchange":
+  - img "Samsung Galaxy F06 5G (Bahama Blue, 64 GB)"
+  - text: Add to Compare
+  - img
+  - text: Samsung Galaxy F06 5G (Bahama Blue, 64 GB) 4.2
+  - img
+  - text: 43,263 Ratings & 2,624 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 64 GB ROM | Expandable Upto 1500 GB
+    - listitem: • 17.02 cm (6.7 inch) HD+ Display
+    - listitem: • 50MP + 2MP | 8MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • Dimensity 6300 Processor
+    - listitem: • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories
+  - text: ₹9,499 ₹12,499 24% off
+  - img
+  - text: Only few left Upto ₹7,150 Off on Exchange
+- link "realme P3 Lite 5G Charger in the Box (Lily White, 128 GB) Add to Compare realme P3 Lite 5G Charger in the Box (Lily White, 128 GB) 4.3 12,376 Ratings & 483 Reviews • 4 GB RAM | 128 GB ROM | Expandable Upto 2 TB • 16.94 cm (6.67 inch) Display • 32MP Rear Camera | 8MP Front Camera • 6000 mAh Battery • Dimensity 6300 Processor • 1 Year Manufacturer Warranty for Device and 6 Months Manufacturer Warranty for Inbox Accessories ₹12,999 Upto ₹10,000 Off on Exchange Bank Offer":
+  - img "realme P3 Lite 5G Charger in the Box (Lily White, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: realme P3 Lite 5G Charger in the Box (Lily White, 128 GB) 4.3
+  - img
+  - text: 12,376 Ratings & 483 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 128 GB ROM | Expandable Upto 2 TB
+    - listitem: • 16.94 cm (6.67 inch) Display
+    - listitem: • 32MP Rear Camera | 8MP Front Camera
+    - listitem: • 6000 mAh Battery
+    - listitem: • Dimensity 6300 Processor
+    - listitem: • 1 Year Manufacturer Warranty for Device and 6 Months Manufacturer Warranty for Inbox Accessories
+  - text: ₹12,999
+  - img
+  - text: Upto ₹10,000 Off on Exchange Bank Offer
+- link "Ai+ Nova 5G (Blue, 128 GB) Add to Compare Ai+ Nova 5G (Blue, 128 GB) 4.2 28,524 Ratings & 1,753 Reviews • 6 GB RAM | 128 GB ROM | Expandable Upto 1 TB • 17.13 cm (6.745 inch) HD+ Display • 50MP Rear Camera | 5MP Front Camera • 5000 mAh Battery • T8200 Processor • 1 Year Warranty on Handset and 6 Months Warranty on the Inbox Accessories ₹9,999 ₹10,999 9% off Upto ₹7,450 Off on Exchange Bank Offer":
+  - img "Ai+ Nova 5G (Blue, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: Ai+ Nova 5G (Blue, 128 GB) 4.2
+  - img
+  - text: 28,524 Ratings & 1,753 Reviews
+  - list:
+    - listitem: • 6 GB RAM | 128 GB ROM | Expandable Upto 1 TB
+    - listitem: • 17.13 cm (6.745 inch) HD+ Display
+    - listitem: • 50MP Rear Camera | 5MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • T8200 Processor
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on the Inbox Accessories
+  - text: ₹9,999 ₹10,999 9% off
+  - img
+  - text: Upto ₹7,450 Off on Exchange Bank Offer
+- link "REDMI Note 14 SE 5G (Crimson Art, 128 GB) Add to Compare REDMI Note 14 SE 5G (Crimson Art, 128 GB) 4.3 30,769 Ratings & 1,400 Reviews • 6 GB RAM | 128 GB ROM • 16.94 cm (6.67 inch) Full HD+ Display • 50MP + 8MP + 2MP | 20MP Front Camera • 5110 mAh Battery • Dimensity 7025 Ultra Processor • 1 Year Warranty on the Handset and 6 Months Warranty on the Inbox Accessories ₹14,999 ₹19,999 25% off Upto ₹11,700 Off on Exchange Bank Offer":
+  - img "REDMI Note 14 SE 5G (Crimson Art, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: REDMI Note 14 SE 5G (Crimson Art, 128 GB) 4.3
+  - img
+  - text: 30,769 Ratings & 1,400 Reviews
+  - list:
+    - listitem: • 6 GB RAM | 128 GB ROM
+    - listitem: • 16.94 cm (6.67 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP + 2MP | 20MP Front Camera
+    - listitem: • 5110 mAh Battery
+    - listitem: • Dimensity 7025 Ultra Processor
+    - listitem: • 1 Year Warranty on the Handset and 6 Months Warranty on the Inbox Accessories
+  - text: ₹14,999 ₹19,999 25% off
+  - img
+  - text: Upto ₹11,700 Off on Exchange Bank Offer
+- link "realme P3 Lite 5G Charger in the Box (Midnight Lily, 128 GB) Add to Compare realme P3 Lite 5G Charger in the Box (Midnight Lily, 128 GB) 4.3 12,376 Ratings & 483 Reviews • 4 GB RAM | 128 GB ROM | Expandable Upto 2 TB • 16.94 cm (6.67 inch) Display • 32MP Rear Camera | 8MP Front Camera • 6000 mAh Battery • Dimensity 6300 Processor • 1 Year Manufacturer Warranty for Device and 6 Months Manufacturer Warranty for Inbox Accessories ₹12,999 Upto ₹10,000 Off on Exchange Bank Offer":
+  - img "realme P3 Lite 5G Charger in the Box (Midnight Lily, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: realme P3 Lite 5G Charger in the Box (Midnight Lily, 128 GB) 4.3
+  - img
+  - text: 12,376 Ratings & 483 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 128 GB ROM | Expandable Upto 2 TB
+    - listitem: • 16.94 cm (6.67 inch) Display
+    - listitem: • 32MP Rear Camera | 8MP Front Camera
+    - listitem: • 6000 mAh Battery
+    - listitem: • Dimensity 6300 Processor
+    - listitem: • 1 Year Manufacturer Warranty for Device and 6 Months Manufacturer Warranty for Inbox Accessories
+  - text: ₹12,999
+  - img
+  - text: Upto ₹10,000 Off on Exchange Bank Offer
+- link "Tecno Spark 30C 5G (Azure Sky, 64 GB) Add to Compare Tecno Spark 30C 5G (Azure Sky, 64 GB) 4.1 1,630 Ratings & 69 Reviews • 4 GB RAM | 64 GB ROM | Expandable Upto 1 TB • 16.94 cm (6.67 inch) Display • 48MP Rear Camera | 8MP Front Camera • 5000 mAh Battery • Dimensity 6300 5G Processor • 1 Year Manufacturer Warranty for Phone ₹9,999 ₹11,999 16% off Only few left Upto ₹7,450 Off on Exchange":
+  - img "Tecno Spark 30C 5G (Azure Sky, 64 GB)"
+  - text: Add to Compare
+  - img
+  - text: Tecno Spark 30C 5G (Azure Sky, 64 GB) 4.1
+  - img
+  - text: 1,630 Ratings & 69 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 64 GB ROM | Expandable Upto 1 TB
+    - listitem: • 16.94 cm (6.67 inch) Display
+    - listitem: • 48MP Rear Camera | 8MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • Dimensity 6300 5G Processor
+    - listitem: • 1 Year Manufacturer Warranty for Phone
+  - text: ₹9,999 ₹11,999 16% off
+  - img
+  - text: Only few left Upto ₹7,450 Off on Exchange
+- link "MOTOROLA g57 power 5G (Pantone Corsair, 128 GB) Add to Compare MOTOROLA g57 power 5G (Pantone Corsair, 128 GB) 4.4 27,207 Ratings & 1,433 Reviews • 8 GB RAM | 128 GB ROM • 17.07 cm (6.72 inch) Full HD+ Display • 50MP + 8MP | 8MP Front Camera • 7000 mAh Battery • 6s Gen 4 Processor • 1 Year Warranty on Handset and 6 Months Warranty on Accessories ₹14,999 ₹17,999 16% off Upto ₹11,700 Off on Exchange Bank Offer":
+  - img "MOTOROLA g57 power 5G (Pantone Corsair, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA g57 power 5G (Pantone Corsair, 128 GB) 4.4
+  - img
+  - text: 27,207 Ratings & 1,433 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM
+    - listitem: • 17.07 cm (6.72 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 8MP Front Camera
+    - listitem: • 7000 mAh Battery
+    - listitem: • 6s Gen 4 Processor
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on Accessories
+  - text: ₹14,999 ₹17,999 16% off
+  - img
+  - text: Upto ₹11,700 Off on Exchange Bank Offer
+- link "MOTOROLA Edge 60 Fusion 5G (PANTONE Zephyr, 128 GB) Add to Compare MOTOROLA Edge 60 Fusion 5G (PANTONE Zephyr, 128 GB) 4.4 1,29,823 Ratings & 6,676 Reviews • 8 GB RAM | 128 GB ROM | Expandable Upto 1 TB • 16.94 cm (6.67 inch) Display • 50MP + 13MP | 32MP Front Camera • 5500 mAh Battery • Dimensity 7400 Processor • 68W Charger • 1 Year Warranty on Handset and 6 Months Warranty on Accessories ₹20,999 ₹24,999 16% off Upto ₹16,400 Off on Exchange Bank Offer":
+  - img "MOTOROLA Edge 60 Fusion 5G (PANTONE Zephyr, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA Edge 60 Fusion 5G (PANTONE Zephyr, 128 GB) 4.4
+  - img
+  - text: 1,29,823 Ratings & 6,676 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM | Expandable Upto 1 TB
+    - listitem: • 16.94 cm (6.67 inch) Display
+    - listitem: • 50MP + 13MP | 32MP Front Camera
+    - listitem: • 5500 mAh Battery
+    - listitem: • Dimensity 7400 Processor
+    - listitem: • 68W Charger
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on Accessories
+  - text: ₹20,999 ₹24,999 16% off
+  - img
+  - text: Upto ₹16,400 Off on Exchange Bank Offer
+- link "POCO C75 5G (Enchanted Green, 64 GB) Add to Compare POCO C75 5G (Enchanted Green, 64 GB) 4.2 1,60,078 Ratings & 6,893 Reviews • 4 GB RAM | 64 GB ROM | Expandable Upto 1 TB • 17.48 cm (6.88 inch) HD+ Display • 50MP Rear Camera | 5MP Front Camera • 5160 mAh Battery • 4s Gen 2 5G Processor • 1 Year Manufacturer Warranty for Phone and 6 Months Warranty for In the Box Accessories ₹10,999 Upto ₹8,400 Off on Exchange Bank Offer":
+  - img "POCO C75 5G (Enchanted Green, 64 GB)"
+  - text: Add to Compare
+  - img
+  - text: POCO C75 5G (Enchanted Green, 64 GB) 4.2
+  - img
+  - text: 1,60,078 Ratings & 6,893 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 64 GB ROM | Expandable Upto 1 TB
+    - listitem: • 17.48 cm (6.88 inch) HD+ Display
+    - listitem: • 50MP Rear Camera | 5MP Front Camera
+    - listitem: • 5160 mAh Battery
+    - listitem: • 4s Gen 2 5G Processor
+    - listitem: • 1 Year Manufacturer Warranty for Phone and 6 Months Warranty for In the Box Accessories
+  - text: ₹10,999
+  - img
+  - text: Upto ₹8,400 Off on Exchange Bank Offer
+- link "realme Narzo 80 Lite 5G (Onyx Black, 128 GB) Add to Compare realme Narzo 80 Lite 5G (Onyx Black, 128 GB) 4.3 1,201 Ratings & 56 Reviews • 4 GB RAM | 128 GB ROM • 16.94 cm (6.67 inch) Display • 32MP Rear Camera • 6000 mAh Battery • 1 Year Warranty ₹12,181 ₹13,999 12% off Only few left Upto ₹9,400 Off on Exchange":
+  - img "realme Narzo 80 Lite 5G (Onyx Black, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: realme Narzo 80 Lite 5G (Onyx Black, 128 GB) 4.3
+  - img
+  - text: 1,201 Ratings & 56 Reviews
+  - list:
+    - listitem: • 4 GB RAM | 128 GB ROM
+    - listitem: • 16.94 cm (6.67 inch) Display
+    - listitem: • 32MP Rear Camera
+    - listitem: • 6000 mAh Battery
+    - listitem: • 1 Year Warranty
+  - text: ₹12,181 ₹13,999 12% off
+  - img
+  - text: Only few left Upto ₹9,400 Off on Exchange
+- link "MOTOROLA g35 5G (Guava Red, 128 GB) Add to Compare MOTOROLA g35 5G (Guava Red, 128 GB) 4.2 11,317 Ratings & 529 Reviews • 8 GB RAM | 128 GB ROM | Expandable Upto 1 TB • 17.07 cm (6.72 inch) Full HD+ Display • 50MP + 8MP | 16MP Front Camera • 5000 mAh Battery • T760 Processor • 12 5G Bands with VoNR|4K Video Recording|Vision Booster Technology • 1 Year on Handset and 6 Months on Accessories ₹12,999 ₹15,499 16% off Upto ₹10,000 Off on Exchange Bank Offer":
+  - img "MOTOROLA g35 5G (Guava Red, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA g35 5G (Guava Red, 128 GB) 4.2
+  - img
+  - text: 11,317 Ratings & 529 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM | Expandable Upto 1 TB
+    - listitem: • 17.07 cm (6.72 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 16MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • T760 Processor
+    - listitem: • 12 5G Bands with VoNR|4K Video Recording|Vision Booster Technology
+    - listitem: • 1 Year on Handset and 6 Months on Accessories
+  - text: ₹12,999 ₹15,499 16% off
+  - img
+  - text: Upto ₹10,000 Off on Exchange Bank Offer
+- link "MOTOROLA G96 5G (Pantone Dresden Blue, 256 GB) Add to Compare MOTOROLA G96 5G (Pantone Dresden Blue, 256 GB) 4.4 93,414 Ratings & 4,715 Reviews • 8 GB RAM | 256 GB ROM • 16.94 cm (6.67 inch) Full HD+ Display • 50MP + 8MP | 32MP Front Camera • 5500 mAh Battery • 7s Gen 2 Processor • 1 Year Warranty on Handset and 6 Months Warranty on Accessories ₹19,999 ₹22,999 13% off Upto ₹15,950 Off on Exchange Bank Offer":
+  - img "MOTOROLA G96 5G (Pantone Dresden Blue, 256 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA G96 5G (Pantone Dresden Blue, 256 GB) 4.4
+  - img
+  - text: 93,414 Ratings & 4,715 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 256 GB ROM
+    - listitem: • 16.94 cm (6.67 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 32MP Front Camera
+    - listitem: • 5500 mAh Battery
+    - listitem: • 7s Gen 2 Processor
+    - listitem: • 1 Year Warranty on Handset and 6 Months Warranty on Accessories
+  - text: ₹19,999 ₹22,999 13% off
+  - img
+  - text: Upto ₹15,950 Off on Exchange Bank Offer
+- link "Samsung Galaxy F06 5G (Bahama Blue, 128 GB) Add to Compare Samsung Galaxy F06 5G (Bahama Blue, 128 GB) 4.2 22,737 Ratings & 1,488 Reviews • 6 GB RAM | 128 GB ROM | Expandable Upto 1500 GB • 17.02 cm (6.7 inch) HD+ Display • 50MP + 2MP | 8MP Front Camera • 5000 mAh Battery • Dimensity 6300 Processor • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories ₹11,999 ₹15,499 22% off Upto ₹9,200 Off on Exchange Bank Offer":
+  - img "Samsung Galaxy F06 5G (Bahama Blue, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: Samsung Galaxy F06 5G (Bahama Blue, 128 GB) 4.2
+  - img
+  - text: 22,737 Ratings & 1,488 Reviews
+  - list:
+    - listitem: • 6 GB RAM | 128 GB ROM | Expandable Upto 1500 GB
+    - listitem: • 17.02 cm (6.7 inch) HD+ Display
+    - listitem: • 50MP + 2MP | 8MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • Dimensity 6300 Processor
+    - listitem: • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories
+  - text: ₹11,999 ₹15,499 22% off
+  - img
+  - text: Upto ₹9,200 Off on Exchange Bank Offer
+- link "POCO M7 Plus 5G (Chrome Silver, 128 GB) Add to Compare POCO M7 Plus 5G (Chrome Silver, 128 GB) 4.3 7,965 Ratings & 395 Reviews • 6 GB RAM | 128 GB ROM | Expandable Upto 2 TB • 17.53 cm (6.9 inch) Display • 50MP AI Dual Camera • 7000 mAh Battery • Snapdragon 6s Gen 3 5G Processor • 1 Year Manufacturer Warranty for Phone and 6 Months Warranty for In the Box Accessories ₹14,999 ₹16,999 11% off Upto ₹11,700 Off on Exchange Bank Offer":
+  - img "POCO M7 Plus 5G (Chrome Silver, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: POCO M7 Plus 5G (Chrome Silver, 128 GB) 4.3
+  - img
+  - text: 7,965 Ratings & 395 Reviews
+  - list:
+    - listitem: • 6 GB RAM | 128 GB ROM | Expandable Upto 2 TB
+    - listitem: • 17.53 cm (6.9 inch) Display
+    - listitem: • 50MP AI Dual Camera
+    - listitem: • 7000 mAh Battery
+    - listitem: • Snapdragon 6s Gen 3 5G Processor
+    - listitem: • 1 Year Manufacturer Warranty for Phone and 6 Months Warranty for In the Box Accessories
+  - text: ₹14,999 ₹16,999 11% off
+  - img
+  - text: Upto ₹11,700 Off on Exchange Bank Offer
+- link "MOTOROLA g35 5G (Midnight Black, 128 GB) Add to Compare MOTOROLA g35 5G (Midnight Black, 128 GB) 4.2 11,317 Ratings & 529 Reviews • 8 GB RAM | 128 GB ROM | Expandable Upto 1 TB • 17.07 cm (6.72 inch) Full HD+ Display • 50MP + 8MP | 16MP Front Camera • 5000 mAh Battery • T760 Processor • 12 5G Bands with VoNR|4K Video Recording|Vision Booster Technology • 1 Year on Handset and 6 Months on Accessories ₹12,999 ₹15,499 16% off Upto ₹10,000 Off on Exchange Bank Offer":
+  - img "MOTOROLA g35 5G (Midnight Black, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: MOTOROLA g35 5G (Midnight Black, 128 GB) 4.2
+  - img
+  - text: 11,317 Ratings & 529 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM | Expandable Upto 1 TB
+    - listitem: • 17.07 cm (6.72 inch) Full HD+ Display
+    - listitem: • 50MP + 8MP | 16MP Front Camera
+    - listitem: • 5000 mAh Battery
+    - listitem: • T760 Processor
+    - listitem: • 12 5G Bands with VoNR|4K Video Recording|Vision Booster Technology
+    - listitem: • 1 Year on Handset and 6 Months on Accessories
+  - text: ₹12,999 ₹15,499 16% off
+  - img
+  - text: Upto ₹10,000 Off on Exchange Bank Offer
+- link "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) Add to Compare Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) 4.2 431 Ratings & 35 Reviews • 6 GB RAM | 128 GB ROM | Expandable Upto 2 TB • 17.12 cm (6.74 inch) HD+ Display • 50MP + 2MP | 8MP Front Camera • 6000 mAh Li-ion Battery • Dimensity 6300 Processor • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories ₹15,499 ₹18,999 18% off Upto ₹12,200 Off on Exchange Bank Offer":
+  - img "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) 4.2
+  - img
+  - text: 431 Ratings & 35 Reviews
+  - list:
+    - listitem: • 6 GB RAM | 128 GB ROM | Expandable Upto 2 TB
+    - listitem: • 17.12 cm (6.74 inch) HD+ Display
+    - listitem: • 50MP + 2MP | 8MP Front Camera
+    - listitem: • 6000 mAh Li-ion Battery
+    - listitem: • Dimensity 6300 Processor
+    - listitem: • 1 Year Manufacturer Warranty for Device and 6 Months for In-Box Accessories
+  - text: ₹15,499 ₹18,999 18% off
+  - img
+  - text: Upto ₹12,200 Off on Exchange Bank Offer
+- link "OPPO K13 5G with 7000mAh and 80W SUPERVOOC Charger In-The-Box (Prism Black, 128 GB) Add to Compare OPPO K13 5G with 7000mAh and 80W SUPERVOOC Charger In-The-Box (Prism Black, 128 GB) 4.5 84,952 Ratings & 4,948 Reviews • 8 GB RAM | 128 GB ROM • 16.94 cm (6.67 inch) Display • 50MP + 2MP | 16MP Front Camera • 7000 mAh Battery • Snapdragon 6 Gen 4 Processor • 80W SUPERVOOC Charger • 1 Year Warranty on the Product and 6 Months Warranty on Inbox Accessories ₹17,999 ₹22,999 21% off Super Deals Upto ₹13,900 Off on Exchange":
+  - img "OPPO K13 5G with 7000mAh and 80W SUPERVOOC Charger In-The-Box (Prism Black, 128 GB)"
+  - text: Add to Compare
+  - img
+  - text: OPPO K13 5G with 7000mAh and 80W SUPERVOOC Charger In-The-Box (Prism Black, 128 GB) 4.5
+  - img
+  - text: 84,952 Ratings & 4,948 Reviews
+  - list:
+    - listitem: • 8 GB RAM | 128 GB ROM
+    - listitem: • 16.94 cm (6.67 inch) Display
+    - listitem: • 50MP + 2MP | 16MP Front Camera
+    - listitem: • 7000 mAh Battery
+    - listitem: • Snapdragon 6 Gen 4 Processor
+    - listitem: • 80W SUPERVOOC Charger
+    - listitem: • 1 Year Warranty on the Product and 6 Months Warranty on Inbox Accessories
+  - text: ₹17,999 ₹22,999 21% off
+  - img
+  - text: Super Deals Upto ₹13,900 Off on Exchange
+- text: Page 1 of 408
+- navigation:
+  - link "1"
+  - link "2"
+  - link "3"
+  - link "4"
+  - link "5"
+  - link "6"
+  - link "7"
+  - link "8"
+  - link "9"
+  - link "10"
+  - link "Next"
+- text: Did you find what you were looking for? Yes No Reviews for Popular Mobiles
+- img "REDMI Note 14 SE 5G (Crimson Art, 128 GB)"
+- link "1. REDMI Note 14 SE 5G (Crimso... 4.3 30,769 Ratings&1,400 Reviews ₹14,999 25% off":
+  - text: 1. REDMI Note 14 SE 5G (Crimso... 4.3
+  - img
+  - text: 30,769 Ratings&1,400 Reviews ₹14,999 25% off
+- list:
+  - listitem: 6 GB RAM | 128 GB ROM
+  - listitem: 16.94 cm (6.67 inch) Full HD+ Display
+  - listitem: 50MP + 8MP + 2MP | 20MP Front Camera
+- text: Most Helpful Review 4
+- img
+- paragraph: Delightful
+- text: Camera- decent Battery- easily pass 1 day with single charge Display- great Performance- as per price awesome Under 12.5k good for day to day ussg
+- paragraph: Flipkart Customer
+- img
+- paragraph: Certified Buyer
+- paragraph: 5 months ago
+- text: Recent Review 2
+- img
+- paragraph: Not good
+- text: Software problem
+- paragraph: Laltu Nath
+- img
+- paragraph: Certified Buyer
+- paragraph: 1 day ago
+- img "MOTOROLA Edge 60 Fusion 5G (PANTONE Zephyr, 128 GB)"
+- link "2. MOTOROLA Edge 60 Fusion 5G ... 4.4 1,29,823 Ratings&6,676 Reviews ₹20,999 16% off":
+  - text: 2. MOTOROLA Edge 60 Fusion 5G ... 4.4
+  - img
+  - text: 1,29,823 Ratings&6,676 Reviews ₹20,999 16% off
+- list:
+  - listitem: 8 GB RAM | 128 GB ROM | Expandable Upto 1 TB
+  - listitem: 16.94 cm (6.67 inch) Display
+  - listitem: 50MP + 13MP | 32MP Front Camera
+- text: Most Helpful Review 4
+- img
+- paragraph: Good quality product
+- text: Good phone in this price range
+- paragraph: Aakash Rathore
+- img
+- paragraph: Certified Buyer
+- paragraph: 7 months ago
+- text: Recent Review 5
+- img
+- paragraph: Just wow!
+- text: Best phone in this price and amezing cemara
+- paragraph: Kapil Sharma
+- img
+- paragraph: Certified Buyer
+- paragraph: Today
+- img "vivo T3 Pro 5G (Sandstone Orange, 256 GB)"
+- link "3. vivo T3 Pro 5G (Sandstone O... 4.5 93,131 Ratings&5,642 Reviews ₹24,999 21% off":
+  - text: 3. vivo T3 Pro 5G (Sandstone O... 4.5
+  - img
+  - text: 93,131 Ratings&5,642 Reviews ₹24,999 21% off
+- list:
+  - listitem: 8 GB RAM | 256 GB ROM
+  - listitem: 17.2 cm (6.77 inch) Full HD+ AMOLED Display
+  - listitem: 50MP + 8MP | 16MP Front Camera
+- text: Most Helpful Review 5
+- img
+- paragraph: Must buy!
+- text: Camera 4.5/5 battery = 5/5 performance = Bgmi constant 60 fps gameplay, but medium heating issue 4.6/5 Display = 4.8/5 Overall charging very fast, speaker l... Read full review
+- paragraph: Raju Barui
+- img
+- paragraph: Certified Buyer
+- paragraph: Sep, 2024
+- text: Recent Review 4
+- img
+- paragraph: Worth the money
+- text: Nice product. Excellent Potrait capt
+- paragraph: Indrajit Bid
+- img
+- paragraph: Certified Buyer
+- paragraph: Today
+- img "Samsung Galaxy F06 5G (Bahama Blue, 128 GB)"
+- link "4. Samsung Galaxy F06 5G (Baha... 4.2 22,737 Ratings&1,488 Reviews ₹11,999 22% off":
+  - text: 4. Samsung Galaxy F06 5G (Baha... 4.2
+  - img
+  - text: 22,737 Ratings&1,488 Reviews ₹11,999 22% off
+- list:
+  - listitem: 6 GB RAM | 128 GB ROM | Expandable Upto 1500 GB
+  - listitem: 17.02 cm (6.7 inch) HD+ Display
+  - listitem: 50MP + 2MP | 8MP Front Camera
+- text: Most Helpful Review 4
+- img
+- paragraph: Wonderful
+- text: Awesome phone! Best for normal use at this price
+- paragraph: Madhumita Shil
+- img
+- paragraph: Certified Buyer
+- paragraph: 11 months ago
+- text: Recent Review 5
+- img
+- paragraph: Worth every penny
+- text: Excellent product from Samsung
+- paragraph: Lotan Kumar Bose
+- img
+- paragraph: Certified Buyer
+- paragraph: Today
+- img "realme Narzo 80 Lite 5G (Onyx Black, 128 GB)"
+- link "5. realme Narzo 80 Lite 5G (On... 4.3 1,201 Ratings&56 Reviews ₹12,181 12% off":
+  - text: 5. realme Narzo 80 Lite 5G (On... 4.3
+  - img
+  - text: 1,201 Ratings&56 Reviews ₹12,181 12% off
+- list:
+  - listitem: 4 GB RAM | 128 GB ROM
+  - listitem: 16.94 cm (6.67 inch) Display
+  - listitem: 32MP Rear Camera
+- text: Most Helpful Review 5
+- img
+- paragraph: Worth every penny
+- text: Awesome for normal use. Delivery boy is good man ✅
+- paragraph: shahanvaz khan
+- img
+- paragraph: Certified Buyer
+- paragraph: 5 months ago
+- text: Recent Review 3
+- img
+- paragraph: Nice
+- text: Phone is good but not but speaker quality is not good 10/6 for speaker
+- paragraph: Maruti dinakar Rauth
+- img
+- paragraph: Certified Buyer
+- paragraph: 3 days ago
+- contentinfo:
+  - text: ABOUT
+  - link "Contact Us"
+  - link "About Us"
+  - link "Careers"
+  - link "Flipkart Stories"
+  - link "Press"
+  - link "Corporate Information"
+  - text: GROUP COMPANIES
+  - link "Myntra"
+  - link "Cleartrip"
+  - link "Shopsy"
+  - text: HELP
+  - link "Payments"
+  - link "Shipping"
+  - link "Cancellation & Returns"
+  - link "FAQ"
+  - text: CONSUMER POLICY
+  - link "Cancellation & Returns"
+  - link "Terms Of Use"
+  - link "Security"
+  - link "Privacy"
+  - link "Sitemap"
+  - link "Grievance Redressal"
+  - link "EPR Compliance"
+  - link "FSSAI Food Safety Connect App"
+  - text: "Mail Us:"
+  - paragraph: Flipkart Internet Private Limited,
+  - paragraph: Buildings Alyssa, Begonia &
+  - paragraph: Clove Embassy Tech Village,
+  - paragraph: Outer Ring Road, Devarabeesanahalli Village,
+  - paragraph: Bengaluru, 560103,
+  - paragraph: Karnataka, India
+  - text: Social
+  - link:
+    - img
+  - link:
+    - img
+  - link:
+    - img
+  - link:
+    - img
+  - text: "Registered Office Address:"
+  - paragraph: Flipkart Internet Private Limited,
+  - paragraph: Buildings Alyssa, Begonia &
+  - paragraph: Clove Embassy Tech Village,
+  - paragraph: Outer Ring Road, Devarabeesanahalli Village,
+  - paragraph: Bengaluru, 560103,
+  - paragraph: Karnataka, India
+  - paragraph: "CIN : U51109KA2012PTC066107"
+  - paragraph:
+    - text: "Telephone:"
+    - link "044-45614700"
+    - text: /
+    - link "044-67415800"
+  - img
+  - link "Become a Seller"
+  - img
+  - link "Advertise"
+  - img
+  - link "Gift Cards"
+  - img
+  - link "Help Center"
+  - text: © 2007-2026 Flipkart.com
+  - img
+```
+
+# Test source
+
+```ts
+   1 | const { expect } = require("@playwright/test");
+   2 |
+   3 | // HomePage class using Playwright's Page Object Model (POM) pattern
+   4 | exports.HomePage = class HomePage {
+   5 |     constructor(page) {
+   6 |       this.page = page;
+   7 |   
+   8 |       // Define locators
+   9 |       this.clickLoginCloseButton = page.getByRole('button', { name: '✕' });
+  10 |       this.clickSearchBar = page.getByRole('textbox', { name: 'Search for Products, Brands' });
+  11 |       this.clickFirstsuggestion = page.getByRole('link', { name: 'mobiles 5g in Mobiles' });
+  12 |       this.clickFirstProduct = page.getByRole('link', { name: 'Bestseller MOTOROLA g57 power' })
+  13 |       this.clickAddToCartIcon = page.locator('div:nth-child(17) > .asbjxx > div > div > div > div > div > div > div > div > div > .css-g5y9jx > svg');
+  14 |       this.cartIcon = page.getByRole('link', { name: 'Cart 1 Cart' });
+  15 |       this.verifyProductInCart = this.page.getByText('MOTOROLA g57 power 5G');
+  16 |       
+  17 |       
+  18 |     }
+  19 |
+  20 |   
+  21 |     /**
+  22 |      * Navigate to the given URL and handle the "Yes" confirmation button
+  23 |      * @param {string} url - The URL to navigate to
+  24 |      */
+  25 |     async gotoUrl(url) {
+  26 |       await this.page.goto(url);
+  27 |       await this.clickLoginCloseButton.waitFor({ state: 'visible' });
+  28 |       await this.clickLoginCloseButton.click({ timeout: 60000 });
+  29 |     }
+  30 |
+  31 |     async AddProduct(productName) { 
+  32 |
+  33 |       await this.clickSearchBar.waitFor({ state: 'visible' });
+  34 |       await this.clickSearchBar.fill(productName);
+  35 |       await this.page.waitForTimeout(5000);
+  36 |       await this.clickFirstsuggestion.waitFor({ state: 'visible' });
+  37 |       await this.clickFirstsuggestion.click();
+  38 |       await this.page.waitForTimeout(5000);
+  39 |       await this.clickFirstProduct.waitFor({ state: 'visible' });
+  40 |       await this.clickFirstProduct.click();
+  41 |       console.log('Product is searched and product details page is displayed');
+  42 |
+  43 |     }
+  44 |
+  45 |     async AddProductToCart() {
+  46 |
+  47 |
+> 48 |       await this.clickAddToCartIcon.waitFor({ state: 'visible' });
+     |                                     ^ Error: locator.waitFor: Test timeout of 30000ms exceeded.
+  49 |       await this.clickAddToCartIcon.click();
+  50 |       console.log('Product is added to cart');
+  51 |       await this.cartIcon.waitFor({ state: 'visible' });
+  52 |       await this.cartIcon.click();
+  53 |       console.log('Cart page is displayed');
+  54 |       await this.VerifyProductInCart.waitFor({ state: 'visible' });
+  55 |       console.log('Product is verified in cart');
+  56 |     }}
+  57 |   
+  58 |     /**
+  59 |      * Wait for and click the "Login to your account" button
+  60 |      */
+  61 |
+  62 |  
+  63 |    
+```

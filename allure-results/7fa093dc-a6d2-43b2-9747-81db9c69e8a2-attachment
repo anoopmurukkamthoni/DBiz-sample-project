@@ -1,0 +1,62 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Goto homepage and add a product to cart
+- Location: C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:12:6
+
+# Error details
+
+```
+Error: Cannot find module '../utils/loginData'
+Require stack:
+- C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js
+- C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\node_modules\playwright\lib\transform\transform.js
+- C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\node_modules\playwright\lib\common\esmLoaderHost.js
+- C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\node_modules\playwright\lib\common\process.js
+    at C:\Users\AnoopM\Downloads\Playwright POM framework-20260317T060002Z-1-001\Playwright POM framework\POM Demo\tests\Homepage.spec.js:17:23
+```
+
+# Test source
+
+```ts
+   1 | // Import Playwright's test and assertion utilities
+   2 | import { test, expect } from '@playwright/test';
+   3 | const { allure } = require('allure-playwright');
+   4 | const { attachArtifacts } = require('../utils/artifacts');
+   5 |
+   6 | // Import Page Object classes
+   7 | //import { LoginPage } from '../pages/login'
+   8 | import { HomePage } from '../pages/homePage';
+   9 |
+  10 | // Define the test case
+  11 |
+  12 | test.only('Goto homepage and add a product to cart', async ({ page }, testInfo) => {
+  13 |     // Instantiate Page Objects
+  14 |     const homePage = new HomePage(page);
+  15 |     allure.label('feature', 'Valid user login')
+  16 |     // Import test data
+> 17 |     const loginData = require('../utils/loginData');
+     |                       ^ Error: Cannot find module '../utils/loginData'
+  18 |     const homePageData = require('../utils/homePageData');
+  19 |   
+  20 |     // Use test data for user credentials and URL
+  21 |     const user = loginData.validUsers.regular;
+  22 |     const url = homePageData.urls;
+  23 |   
+  24 |     // Step 1: Navigate to home page
+  25 |     await homePage.gotoUrl(url.home);
+  26 |     await expect(page).toHaveURL(url.home); // Assert correct URL
+  27 |     console.log('Home page has been opened');
+  28 |     await homePage.AddTocart('wallet');
+  29 |     console.log('product added to cart');
+  30 |     await attachArtifacts(page, testInfo);
+  31 |     //await homePage.AddProductToCart();
+  32 | });
+  33 |
+  34 |
+```

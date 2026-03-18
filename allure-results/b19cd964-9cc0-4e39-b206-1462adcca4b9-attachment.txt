@@ -1,0 +1,3 @@
+Home page has been opened
+Product is searched and product details page is displayed
+product added to cart
